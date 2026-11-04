@@ -37,3 +37,40 @@ THERESA: …e por que mulheres comuns estão chorando lágrimas de alegria ao se
 - Nomes novos pra não conflitar com Sarah, Brenda, Amanda, Mary, John.
 - Prova sensorial em cada um; sem número de produto (Soul Flush ainda não foi apresentado). Frasco só na mão da Carol.
 - ~30 s no total. Compensar cortando a 2ª apresentação da Theresa (2:49–3:00).
+
+---
+
+## BTC 02 · Corte midiático RFK Jr. · bloco 4, ~8:50–9:05
+**Posição:** depois de "…using the excuse that it was for our health." e antes de "But that was just the lie they told".
+**Função:** autoridade pública valida o flúor como vilão; Theresa faz a ponte com a pineal.
+
+### EN
+THERESA: …using the excuse that it was for our health.
+
+[CORTE MIDIÁTICO · clipe real 8–12 s · RFK Jr. no púlpito/entrevista · lower third "Robert F. Kennedy Jr. · U.S. Secretary of Health and Human Services"]
+Trecho em que ele diz que o flúor na água é resíduo industrial ligado a perda de QI e deveria sair da água pública. Fala original, sem dublagem.
+
+[LETTERING] "The man in charge of America's health just said it on camera."
+
+[VOLTA THERESA, close] Did you hear that? The highest health authority in this country is now saying out loud what my grandmother knew 60 years ago. [FP] They can't hide it anymore. But notice what he didn't say. He talked about your IQ. He didn't talk about the one gland that absorbs more fluoride than any other tissue in your body. The gland that connects you to God. That part is still off limits on television.
+
+But that was just the lie they told to hide the real intention behind it…
+
+### PT
+THERESA: …usando a desculpa de que era pela nossa saúde.
+
+[CORTE MIDIÁTICO · RFK Jr. · "Secretário de Saúde dos EUA"] Flúor na água é resíduo industrial ligado a perda de QI e deveria sair da água pública.
+
+[LETTERING] "O homem responsável pela saúde da América acabou de dizer isso na câmera."
+
+[VOLTA THERESA] Você ouviu? A maior autoridade de saúde deste país agora está dizendo em voz alta o que a minha avó sabia há 60 anos. [FP] Eles não conseguem mais esconder. Mas repara no que ele não disse. Ele falou do seu QI. Não falou da única glândula que absorve mais flúor do que qualquer outro tecido do seu corpo. A glândula que te conecta com Deus. Essa parte ainda é proibida na televisão.
+
+Mas isso era só a mentira que contaram pra esconder a verdadeira intenção…
+
+### Alternativa (presidente antigo no púlpito)
+Footage P&B anos 50/60 anunciando a fluoretação como avanço de saúde pública, lettering "1950s · The promise". Volta: "That's the promise they made. Here's what they didn't tell your grandmother." Mais fraco: ilustra a mentira em vez de validar a verdade.
+
+### Notas
+- Clipe real, fala original. Nunca atribuir "pineal" ao RFK; a ponte é da Theresa.
+- Lettering do cargo só enquanto ele estiver no cargo; senão "a Kennedy said it on camera".
+- Emenda direto no NRC 2006 (9:37). Mesmo vilão institucional do B1 da Leva 02.
