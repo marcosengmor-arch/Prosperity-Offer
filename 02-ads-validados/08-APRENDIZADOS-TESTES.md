@@ -18,6 +18,7 @@ Fonte: prints do ClickUp + docs Leva 01, 04, 05 e 06. Só entram aqui ads com re
 | B18 | Theresa (UGC) | Body SD02 validado + $197 + Sarah | Subir |
 | B19 | Cinematográfico, narrador | Epstein, "pornographic thing", flight logs | Prejuízo |
 | B24 | Cinematográfico, narrador | "Bastards in suits", CIA Guerra Fria | Prejuízo |
+| Body 04 (Darlysson, TikTok) | Médium sem nome (UGC, avatar ebmOHRWHwvE) | 4 sinais + "feche os olhos" + receita de 4 ingredientes (1 dissolve, 1 amplifica, 2 selam) + 7 dias | Validado |
 
 ## O que separa os que validam dos que perdem
 
@@ -30,6 +31,12 @@ Fonte: prints do ClickUp + docs Leva 01, 04, 05 e 06. Só entram aqui ads com re
 7. **Tom íntimo vence tom agressivo.** "Bastards", "pornographic", "screw it", "why the hell" estão nos dois cinematográficos que perderam (B19, B24). Ainda sem leitura dos B25/B26 que usam "Screw it" em UGC.
 8. **Formato:** UGC falando pra câmera > esquete/avatar modelado > podcast com celebridade > âncora de TV > cinematográfico em off (0 de 2).
 9. **Story importa mais que ângulo.** B15 era UGC, mecanismo certo e CTA validado, mas sem cena e sem prova concreta, e perdeu.
+
+## Body 04 do outro copy (validado): o que ele confirma e o que acrescenta
+- Confirma: UGC, primeira pessoa, mecanismo em uma metáfora (antena + crosta), CTA validado ($97 / 19.000 / 24 h / derrubado 3x), avó com diário, 77.000 mulheres.
+- Estrutura que validou: hook "Most women still don't know this… my friend" → "levei três anos, mostro em dois minutos, cabe em 4 ingredientes" → 4 sinais (acorda às 3h; reza e vê os outros receberem; dinheiro entra e sai; feche os olhos e só vê escuridão) → Mateus 6:22 → antena/crosta → "nunca foi culpa sua" → diário da avó → função de cada ingrediente → 7 dias (sono, mente quieta, peso sai) → intuição volta → 77.000 + Grammys → CTA.
+- Acrescenta ao arsenal: lista de sinais como espinha (não só hook), com o 4º sinal sendo o teste dos olhos; ingredientes com função ("um dissolve a crosta, um aumenta o sinal, dois selam a ponte"); linha do tempo de 7 dias; nome chiclete "Forgotten Biblical Recipe" e "Fluoride Crust"; corpo curto (~1:40) sem história longa.
+- Elementos dos outros bodies desse copy (NRC 2006, $50.000/ano das celebridades, 15 bilhões de views, rádio que não desliga, $33.000 de dívida) ainda sem resultado: usar como tempero, não como aposta.
 
 ## Regras pra próxima leva
 - Avatar sempre da lista validada (`03-personagens/07-avatares-validados.md`), UGC, mulher.
