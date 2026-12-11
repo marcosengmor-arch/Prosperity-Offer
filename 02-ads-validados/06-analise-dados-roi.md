@@ -64,13 +64,13 @@ Gancho novo H14, em um body com avatar trocado que validou (B04 AV6)
 
 **MRC B07-INFO H2 (07H02) \> CAMPEÃO** (11/12)
 
-22 vendas + 4 upsells · gasto $496,91 · CPA $22,59 · receita $1.003,28 · ROAS 2,02. Hook H14 + body do truque bíblico com os dedos (Vaticano), cenas IA + avatar, CTA $97 / 2 horas / deletado 5x. Variações laterais e novo fecho em `05-output/`.
+22 vendas + 4 upsells · gasto $496,91 · CPA $22,59 · receita $1.003,28 · ROAS 2,02. Hook H14 + body do truque bíblico com os dedos (Vaticano), UGC com Joe Dispenza falando, CTA $97 / 2 horas / deletado 5x. Variações laterais e novo fecho em `05-output/`.
 
-**MRC B08-INFO H2 \> lucro** (11/12)
+**MRC B08-INFO H2 \> lucro** (11/12) · 100% cinematográfico, estilo B03H1 VF-02
 
 5 vendas + 1 upsell · gasto $145,14 · CPA $29,03 · receita $233,38 · ROAS 1,61.
 
-**MRC B08-INFO H3 \> lucro** (11/12)
+**MRC B08-INFO H3 \> lucro** (11/12) · 100% cinematográfico, estilo B03H1 VF-02
 
 7 vendas + 2 upsells · gasto $256,62 · CPA $36,66 · receita $364,53 · ROAS 1,42.
 

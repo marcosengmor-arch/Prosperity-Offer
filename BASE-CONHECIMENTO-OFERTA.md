@@ -206,9 +206,9 @@ Soar como mais um guru · falta da tríade ciência/Bíblia/tradição · tom qu
 | B04H7 | 92% | Empatou |
 | B04H2 AVATAR 14 | — | Validado (homem, cenário tarot) |
 | B04H14 AV06 | — | Validado (hook H14 novo em body B04 com avatar AV06) |
-| MRC B07-INFO H2 (07H02) | ROAS 2,02 · CPA $22,59 · 22 vendas + 4 up · gasto $496,91 · receita $1.003,28 | **Campeão** (11/12): H14 + body truque dos dedos/Vaticano, cenas IA + avatar, CTA $97 / 2 h / 5x |
-| MRC B08-INFO H2 | ROAS 1,61 · CPA $29,03 · 5 vendas + 1 up · gasto $145,14 · receita $233,38 | Lucro (11/12) |
-| MRC B08-INFO H3 | ROAS 1,42 · CPA $36,66 · 7 vendas + 2 up · gasto $256,62 · receita $364,53 | Lucro (11/12) |
+| MRC B07-INFO H2 (07H02) | ROAS 2,02 · CPA $22,59 · 22 vendas + 4 up · gasto $496,91 · receita $1.003,28 | **Campeão** (11/12): H14 + body truque dos dedos/Vaticano, UGC com Joe Dispenza falando, CTA $97 / 2 h / 5x |
+| MRC B08-INFO H2 (100% cinematográfico, estilo B03H1 VF-02) | ROAS 1,61 · CPA $29,03 · 5 vendas + 1 up · gasto $145,14 · receita $233,38 | Lucro (11/12) |
+| MRC B08-INFO H3 (100% cinematográfico, estilo B03H1 VF-02) | ROAS 1,42 · CPA $36,66 · 7 vendas + 2 up · gasto $256,62 · receita $364,53 | Lucro (11/12) |
 
 ### Swipe de hooks validados
 - H1: "It took me three years to open my third eye, but I'm going to show you how to do it in two minutes."

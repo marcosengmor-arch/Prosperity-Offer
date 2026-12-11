@@ -1,25 +1,25 @@
 # AD 07H02 — PLANO DE VARIAÇÕES LATERAIS (lateralizar a escala)
 
-**Ad base (validado):** 07H02 · cenas IA + avatar · hook H14 "3 bizarre signs your pineal gland is active and you didn't realize it" · body do truque bíblico com os dedos (Vaticano, manuscritos de 3.000 anos, estátua de 4 metros, 1%, Arquivos Secretos 2019, 77.000, Grammys, $97 / 2 horas / derrubado 5x).
+**Ad base (campeão, ROAS 2,02 / CPA $22,59):** 07H02 = MRC B07-INFO H2 · UGC com Joe Dispenza falando · hook H14 "3 bizarre signs your pineal gland is active and you didn't realize it" · body do truque bíblico com os dedos (Vaticano, manuscritos de 3.000 anos, estátua de 4 metros, 1%, Arquivos Secretos 2019, 77.000, Grammys, $97 / 2 horas / derrubado 5x).
 **Headline fixa em todas as peças:** `NATURAL WAY TO OPEN YOUR THIRD EYE` (validada no B06H1).
 **Regra geral (aprendizados 08):** body intacto, muda UMA variável por peça. Avatar sempre da lista validada. Conspiração só em 1 hook. Hook ≤ 15 palavras com objeto ou ação.
 
-**Ordem de produção sugerida (maior chance por menor custo):** 1) avatares → 2) empilhamentos → 3) hooks novos → 4) formatos → 5) visuais.
+**Ordem de produção sugerida (maior chance por menor custo):** 1) formatos VF2/VF5 (cinematográfico já validou no B08) → 2) empilhamentos → 3) avatares → 4) hooks novos → 5) visuais.
 
 ---
 
-## 1. Trocar avatar (body e voz da copy iguais; só rosto e cenário)
+## 1. Trocar avatar (body e voz da copy iguais; só rosto e cenário). Avatar atual: Joe Dispenza (homem, autoridade). As trocas abaixo testam o eixo oposto: mulher comum / médium de bairro.
 
 | Peça | Avatar | Referência | Por quê | Troca na copy |
 |---|---|---|---|---|
 | AV1 | Doctor Traci | tiktok.com/@doctortraci/video/7424632566705163526 | AV do B04, validado; "médium de bairro" em casa | nenhuma |
 | AV2 | Wendy McCallum (AV06) | tiktok.com/@wendymccallummedium/video/7437243526523407648 | o hook H14 já validou com ela (B04H14 AV06); cliente confirmou "deu muito bom" | nenhuma |
-| AV3 | Psychic Today (AV14, homem, cenário tarô) | tiktok.com/@psychictoday/video/7244876831676058906 | único avatar masculino validado (B04H2 AV14); abre público masculino | "I have never seen this fail on a woman who actually ran it" → "on anyone who actually ran it" |
+| AV3 | Psychic Today (AV14, homem, cenário tarô) | tiktok.com/@psychictoday/video/7244876831676058906 | homem comum no lugar da autoridade; isola se o que vale é o gênero ou a autoridade do Joe | nenhuma |
 | AV4 | Jules van de Gevel (AV do B06, loira ~50) | tiktok.com/@julesvandegevel/video/7634647852299439381 | validado no B06H1, mesma headline | nenhuma |
 | AV5 | IntuitiveKB (Karen Bell) | youtube.com/@IntuitiveKB/shorts | cliente confirmou que "deu bom" (22/10); ainda não rodou neste body | nenhuma |
 | AV6 (reserva) | Influenciadora AV2 | youtube.com/shorts/ebmOHRWHwvE | validou no Body 04 (Darlysson) | nenhuma |
 
-Se o avatar atual do 07H02 for um destes, pula ele e sobe o reserva.
+Nas avatares mulheres, manter "I have never seen this fail on a woman who actually ran it" (fica mais natural ainda).
 
 ---
 
@@ -28,12 +28,12 @@ Se o avatar atual do 07H02 for um destes, pula ele e sobe o reserva.
 | Peça | Formato | Como | Referência |
 |---|---|---|---|
 | VF1 | Podcast | Avatar na mesa com host masculino cético. Body vira diálogo na cadência do `04-pesquisa/SWIPE-PODCAST-CADENCIA.md`: host entra 8 a 10 vezes só repetindo número ou reagindo ("Four meters?", "Ninety-seven dollars"), nunca acrescenta informação; host assume o CTA. Lower third com o nome do avatar. | B4-1 da Leva 02 (Traci + Rogan) |
-| VF2 | 100% cinematográfico, voz original do avatar | Sem rosto. Só cenas IA: pinha do Vaticano (Cortile della Pigna), manuscritos, exposição dos Arquivos Secretos 2019, mãos fazendo o truque, Grammys, tela "REMOVED". Tom calmo e confessional (os cinematográficos que perderam eram agressivos: B19/B24). | MCR 03-H1-VF2 |
-| VF3 | 100% cinematográfico, voz masculina mais velha (clone Joe Dispenza) | Mesmo corte do VF2, voz do Joe. Amarra com a VSL V2 (Joe) no fundo do funil. Trocar "on a woman" → "on anyone". | MCR 03-H1-VF2 + VSL V2 |
+| VF2 | 100% cinematográfico, voz original do Joe | Sem rosto. Só cenas IA: pinha do Vaticano (Cortile della Pigna), manuscritos, exposição dos Arquivos Secretos 2019, mãos fazendo o truque, Grammys, tela "REMOVED". Tom calmo e confessional (os cinematográficos que perderam eram agressivos: B19/B24). | MCR 03-H1-VF2 |
+| VF3 | 100% cinematográfico, voz feminina (clone da Theresa dos ads SD02) | Mesmo corte do VF2, voz da Theresa. Isola a voz: o 07 já é o Joe, então a variação é a mulher. | MCR 03-H1-VF2 + SD02 |
 | VF4 | Formato carro | Mulher no banco do passageiro falando pra câmera, homem dirigindo e reagindo curto. Já produzido como variação do B03 (ref. U-081ADXyS0). | VF3 do B03 (Leva 01) |
 | VF5 | Tela dividida UGC | Avatar em cima falando pro celular, cenas IA do ad original embaixo, música misteriosa. É o formato em que o H14 validou (B04 AV06). | B04H14 AV06 |
 
-Cinematográfico (VF2/VF3) entra só porque é variação de body validado, nunca como aposta nova (regra da leva).
+Cinematográfico (VF2/VF3) é aposta forte: o B08-INFO validou nesse formato (H2 ROAS 1,61, H3 1,42). Mesma regra: só em cima de body validado.
 
 ---
 
