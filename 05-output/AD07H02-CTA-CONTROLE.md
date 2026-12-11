@@ -58,6 +58,48 @@ Hook (H14): 3 bizarre signs your pineal gland is active and you didn't realize i
 
 [NOVO] Depois que você vê, não dá pra desver. Mas você nunca mais vai ser enganada. Se o vídeo ainda estiver disponível, assista até o fim. Pode ser exatamente o que você andou pedindo em oração.
 
+## VERSÃO ESCOLHIDA — CTA controle + $97 / 2 horas / deletado 5 vezes (EN)
+
+Corte depois de "…including some you would recognize from the Grammys."
+
+[NOVO] Now I want you to watch the same video that opened my third eye.
+
+[MANTIDO] I charge $97 for each viewing, but now, after thousands of people donated part of the unexpected amounts of money they received after activating their third eye with this trick, I'm making this video free for the next 2 hours.
+
+[NOVO] I'm leaving the link below for you to watch completely free.
+
+[MANTIDO] Video platforms have deleted this content more than 5 times in the last week under an order linked to the Vatican, claiming unauthorized knowledge. And the next removal could be permanent.
+
+[NOVO] So be quick and click the button before it gets taken down for good.
+
+[NOVO] Don't wait another day. If you've been doubting your intuition, asking for signs, or feeling like someone close to you isn't telling you everything, stop what you're doing and watch.
+
+[NOVO] If there's still a button below, it means it's available.
+
+[NOVO] You can keep ignoring the signs and wondering why manifestation never works in your favor… or spend 15 seconds finding out what your intuition has been trying to tell you all this time.
+
+[NOVO] Once you see it, you can't unsee it. But you'll never be fooled again. If the video is still available, watch till the end. It could be exactly what you've been praying for.
+
+## VERSÃO ESCOLHIDA (PT)
+
+Agora eu quero que você assista ao mesmo vídeo que abriu o meu terceiro olho.
+
+Eu cobro $97 por cada acesso, mas agora, depois que milhares de pessoas doaram parte do dinheiro inesperado que receberam ao ativar o terceiro olho com esse truque, estou liberando esse vídeo de graça pelas próximas 2 horas.
+
+Estou deixando o link abaixo pra você assistir totalmente de graça.
+
+As plataformas de vídeo já apagaram esse conteúdo mais de 5 vezes na última semana, por uma ordem ligada ao Vaticano, alegando conhecimento não autorizado. E a próxima remoção pode ser permanente.
+
+Então seja rápida e clique no botão antes que seja derrubado de vez.
+
+Não espere mais um dia. Se você anda duvidando da sua intuição, pedindo sinais ou sentindo que alguém próximo não está te contando tudo, pare o que está fazendo e assista.
+
+Se ainda tem um botão abaixo, significa que está disponível.
+
+Você pode continuar ignorando os sinais e se perguntando por que a manifestação nunca funciona a seu favor… ou gastar 15 segundos descobrindo o que a sua intuição está tentando te dizer esse tempo todo.
+
+Depois que você vê, não dá pra desver. Mas você nunca mais vai ser enganada. Se o vídeo ainda estiver disponível, assista até o fim. Pode ser exatamente o que você andou pedindo em oração.
+
 ## Notas de edição
 - Ponto de corte: logo depois de "…including some you would recognize from the Grammys." O "Now I want you to watch the same video" cola direto (o vídeo acabou de ser citado).
 - Saem com o fecho antigo: $97 / 2 horas, "deleted 5 times", "never seen this fail on a woman". Se o editor quiser manter uma linha de urgência antiga, a única que não briga com o controle é "Video platforms have deleted this content more than 5 times in the last week", colocada antes de "So be quick…". Fora isso, controle intacto.
