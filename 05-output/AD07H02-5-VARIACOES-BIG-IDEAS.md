@@ -325,13 +325,17 @@ Mais de 77.000 pessoas já despertaram com ele depois que eu lancei um vídeo mo
 **Big idea:** de quem o Joe aprendeu, igual à VSL do funil: um rabino de uma pequena comunidade do Brooklyn que guardava fragmentos que o sistema Rockefeller nunca conseguiu comprar; "cuide da ponte de Deus na sua mente"; 3.000 anos de rabino pra rabino; episódio com o Joe Rogan derrubado em 24 horas. Nada de médium, nada de avó.
 **Mexe em:** P1 vira a origem; P4 vira o sistema Rockefeller (2 linhas, limite de conspiração); P9 troca Grammys por "primeira fila dos meus retiros" (VSL). Único hook conspiratório da leva é o H1.
 
-## Hooks (3 ângulos: censura/notícia · elite tentou comprar · curiosidade visual)
+## Hooks (3 ângulos: censura/notícia · elite tentou comprar · confissão de autoridade). O rabino fica só no body.
 - H1 [Notícia/censura · JEFF "this morning" + dispositivo da VSL] They pulled my Rogan episode 24 hours after I showed this finger trick. Just watch.
   > PT: Derrubaram meu episódio com o Rogan 24 horas depois que eu mostrei esse truque dos dedos. Só assistam.
-- H2 [Elite · SD02 "Epstein tried to buy the secret", ângulo; único conspiratório do trio] A rabbi in Brooklyn showed me the 15-second trick the Rockefellers tried to buy.
-  > PT: Um rabino no Brooklyn me mostrou o truque de 15 segundos que os Rockefeller tentaram comprar.
-- H3 [Curiosidade visual · VG01 react, mãos em close] Watch my fingers. A Brooklyn rabbi made me promise never to post this trick.
-  > PT: Olha os meus dedos. Um rabino do Brooklyn me fez prometer nunca postar esse truque.
+- H2 [Elite · SD02 "Epstein tried to buy the secret", ângulo; único conspiratório do trio] The Rockefellers tried to buy this 15-second finger trick. Now I'm giving it away.
+  > PT: Os Rockefeller tentaram comprar esse truque de 15 segundos com os dedos. Agora eu estou dando de graça.
+- H3 [Confissão de autoridade · H1 SD02 "three years / two minutes", na voz do Joe] I spent 30 years studying the brain. A 15-second finger trick beat all of it.
+  > PT: Passei 30 anos estudando o cérebro. Um truque de 15 segundos com os dedos venceu tudo isso.
+- Reserva [Curiosidade visual · VG01, mãos em close] Watch my fingers. This is the trick they cut from my Rogan episode.
+  > PT: Olha os meus dedos. Esse é o truque que cortaram do meu episódio com o Rogan.
+- Reserva [Black Book #15] This might get me canceled, but your brain has a switch, and it's under your fingers.
+  > PT: Isso pode me cancelar, mas o seu cérebro tem um interruptor, e ele fica debaixo dos seus dedos.
 
 ## Body EN (marcado)
 [SAI] ~~Most people still don't know this, but they all need to decalcify their pineal gland quickly. Because if your pineal gland isn't calcified, my friend, you have no idea what you're capable of.~~
