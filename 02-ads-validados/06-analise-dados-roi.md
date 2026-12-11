@@ -62,4 +62,8 @@ Gancho novo H14, em um body com avatar trocado que validou (B04 AV6)
   
   
 
+**07H02 \> validou forte** (11/12)
+
+Hook H14 + body do truque bíblico com os dedos (Vaticano), cenas IA + avatar, CTA $97 / 2 horas / deletado 5x. ROI não informado. Variações laterais e novo fecho em `05-output/`.
+
 # Avatares Validados  

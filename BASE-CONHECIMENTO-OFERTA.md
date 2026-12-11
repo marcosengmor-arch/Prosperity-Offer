@@ -206,6 +206,7 @@ Soar como mais um guru · falta da tríade ciência/Bíblia/tradição · tom qu
 | B04H7 | 92% | Empatou |
 | B04H2 AVATAR 14 | — | Validado (homem, cenário tarot) |
 | B04H14 AV06 | — | Validado (hook H14 novo em body B04 com avatar AV06) |
+| 07H02 | — | **Validou forte** (11/12): H14 + body truque dos dedos/Vaticano, cenas IA + avatar, CTA $97 / 2 h / 5x |
 
 ### Swipe de hooks validados
 - H1: "It took me three years to open my third eye, but I'm going to show you how to do it in two minutes."
