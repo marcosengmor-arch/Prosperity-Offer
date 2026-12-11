@@ -19,7 +19,9 @@ Fonte: prints do ClickUp + docs Leva 01, 04, 05 e 06. Só entram aqui ads com re
 | B19 | Cinematográfico, narrador | Epstein, "pornographic thing", flight logs | Prejuízo |
 | B24 | Cinematográfico, narrador | "Bastards in suits", CIA Guerra Fria | Prejuízo |
 | Body 04 (Darlysson, TikTok) | Médium sem nome (UGC, avatar ebmOHRWHwvE) | 4 sinais + "feche os olhos" + receita de 4 ingredientes (1 dissolve, 1 amplifica, 2 selam) + 7 dias | Validado |
-| **07H02** (11/12) | Cenas IA + avatar, narrador em 1ª pessoa | Hook H14 "3 bizarre signs your pineal gland is active" + body do truque bíblico com os dedos (Vaticano, estátua de 4 m, manuscritos 3.000 anos, 1%, Arquivos Secretos 2019, 77.000, Grammys) + CTA $97 / 2 h / deletado 5x | **Validou forte** (ROI não informado) |
+| **MRC B07-INFO H2** (07H02, 11/12) | Cenas IA + avatar, narrador em 1ª pessoa | Hook H14 "3 bizarre signs your pineal gland is active" + body do truque bíblico com os dedos (Vaticano, estátua de 4 m, manuscritos 3.000 anos, 1%, Arquivos Secretos 2019, 77.000, Grammys) + CTA $97 / 2 h / deletado 5x | **Campeão**: 22 vendas + 4 upsells, gasto $496,91, CPA $22,59, receita $1.003,28, ROAS 2,02 |
+| MRC B08-INFO H2 (11/12) | Cenas IA (INFO) | body B08 (registrar espinha) | Lucro: 5 vendas + 1 upsell, gasto $145,14, CPA $29,03, receita $233,38, ROAS 1,61 |
+| MRC B08-INFO H3 (11/12) | Cenas IA (INFO) | body B08 (registrar espinha) | Lucro: 7 vendas + 2 upsells, gasto $256,62, CPA $36,66, receita $364,53, ROAS 1,42 |
 
 ## O que separa os que validam dos que perdem
 
@@ -39,9 +41,10 @@ Fonte: prints do ClickUp + docs Leva 01, 04, 05 e 06. Só entram aqui ads com re
 - Acrescenta ao arsenal: lista de sinais como espinha (não só hook), com o 4º sinal sendo o teste dos olhos; ingredientes com função ("um dissolve a crosta, um aumenta o sinal, dois selam a ponte"); linha do tempo de 7 dias; nome chiclete "Forgotten Biblical Recipe" e "Fluoride Crust"; corpo curto (~1:40) sem história longa.
 - Elementos dos outros bodies desse copy (NRC 2006, $50.000/ano das celebridades, 15 bilhões de views, rádio que não desliga, $33.000 de dívida) ainda sem resultado: usar como tempero, não como aposta.
 
-## 07H02 (validou forte, 11/12): o que ele confirma e o que muda
+## MRC B07-INFO H2 = 07H02 (campeão, ROAS 2,02, CPA $22,59): o que ele confirma e o que muda
 - Confirma: hook H14 de lista (3ª validação do H14, depois de B04 AV06); CTA de preço/tempo/derrubada ($97 / 2 h / 5x); conspiração do Vaticano como tempero com objeto concreto (estátua de 4 m, Arquivos 2019), não como história inteira.
 - Muda a leitura: cenas IA + avatar também validam, não só UGC puro. Body curto, sem cena pessoal (sem garfo, sem casamento), segurou porque a promessa é um truque físico ("com os dedos", "15 segundos") e cada parágrafo tem um objeto.
+- Números (11/12): 22 vendas + 4 upsells em $496,91 de gasto, receita $1.003,28. É o melhor CPA da conta ($22,59). B08-INFO H2 (ROAS 1,61) e H3 (ROAS 1,42) também deram lucro no mesmo formato de cenas IA.
 - Decisão tomada: headline fixa passa a ser "NATURAL WAY TO OPEN YOUR THIRD EYE" nas variações; fecho vira CTA controle B03H1 mantendo $97 / 2 h / deletado 5x (`05-output/AD07H02-CTA-CONTROLE.md`). Variações laterais em `05-output/AD07H02-VARIACOES-LATERAIS.md`.
 
 ## Regras pra próxima leva
