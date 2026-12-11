@@ -2,7 +2,7 @@
 
 Base: MRC B07-INFO H2 (campeão, ROAS 2,02). Espinha fica: Joe Dispenza em UGC, truque bíblico dos dedos, Vaticano (estátua de 4 m, manuscritos de 3.000 anos, Arquivos Secretos 2019), 77.000, CTA original do 07H02 ($97 / 2 h / deletado 5x).
 Headline fixa em todas: **NATURAL WAY TO OPEN YOUR THIRD EYE**.
-Cada variação enxerta **uma** big idea validada e mexe só no bloco marcado. Marcação: `[MANTIDO]` = 07H02 palavra por palavra · `[SAI]` = removido · `[NOVO]` = enxerto · `[1-2 PALAVRAS]` = parágrafo do 07 com troca mínima.
+Cada variação enxerta **uma** big idea validada e mexe só no bloco marcado. Hooks: 3 ângulos diferentes por ad, nenhum hook repetido entre os 5, cada um modelado em um escalado/validado diferente (H14 aparece uma vez só, no V1). Marcação: `[MANTIDO]` = 07H02 palavra por palavra · `[SAI]` = removido · `[NOVO]` = enxerto · `[1-2 PALAVRAS]` = parágrafo do 07 com troca mínima.
 Origem do Joe (da VSL V2 / David Song): acidente de 1986, 30 anos medindo cérebros, rabino de uma pequena comunidade do Brooklyn que guardava fragmentos que o sistema Rockefeller nunca conseguiu comprar, "ponte de Deus" (Gênesis 32:30), 4 ingredientes de Êxodo 30, episódio com o Joe Rogan derrubado em 24 horas. Nada de avó, nada de médium.
 
 CTA (igual nas 5): o CTA original do 07H02, sem troca.
@@ -15,13 +15,13 @@ CTA (igual nas 5): o CTA original do 07H02, sem troca.
 **Big idea:** lista de 3 sinais (H14 / B04H2 / B02, 3 validações). O hook campeão promete "3 bizarre signs" e o body do 07 só entrega "feche os olhos". V1 fecha o loop: os 3 sinais entram no lugar de "decalcify" e "dirty reason".
 **Mexe em:** P1 e P4 saem; bloco dos sinais entra; P5 ganha uma linha.
 
-## Hooks
-- H1 [H14 literal] 3 bizarre signs your pineal gland is active and you didn't realize it.
+## Hooks (3 ângulos: lista · teste · pergunta)
+- H1 [Lista · H14 literal, único uso na leva] 3 bizarre signs your pineal gland is active and you didn't realize it.
   > PT: 3 sinais bizarros de que a sua glândula pineal está ativa e você não percebeu.
-- H2 [B04H2 literal] Three weird signs your third eye is already open and you didn't even realize it.
-  > PT: Três sinais estranhos de que o seu terceiro olho já está aberto e você nem percebeu.
-- H3 [H14, 1-2 palavras] 3 bizarre signs your pineal gland is waking up and you're calling it coincidence.
-  > PT: 3 sinais bizarros de que a sua glândula pineal está acordando e você está chamando de coincidência.
+- H2 [Teste · DDV-AD02 "close your eyes", ângulo invertido pro 3º sinal] Close your eyes right now. If you see a light instead of darkness, your third eye is already open.
+  > PT: Feche os olhos agora. Se você vê uma luz em vez de escuridão, o seu terceiro olho já está aberto.
+- H3 [Pergunta · Black Book #31 "have you ever noticed"] Have you ever noticed you think of someone and they call? That's not coincidence. That's a gland.
+  > PT: Já reparou que você pensa em alguém e a pessoa liga? Não é coincidência. É uma glândula.
 
 ## Body EN (marcado)
 [SAI] ~~Most people still don't know this, but they all need to decalcify their pineal gland quickly. Because if your pineal gland isn't calcified, my friend, you have no idea what you're capable of.~~
@@ -93,13 +93,13 @@ Mais de 77.000 pessoas já despertaram com ele depois que eu lancei um vídeo mo
 **Big idea:** B06H1 (escalado) + aviso do MRC B03 (validado). Desejo nº 1 do público: saber quem mente.
 **Mexe em:** P1 vira aviso; P4 sai; P6 (resultado) vira bloco "lies taste bitter". Resto intacto.
 
-## Hooks
-- H1 [B06H1 literal] This ancient ritual to open the third eye is why I'll NEVER fall for a lie again.
+## Hooks (3 ângulos: benefício · contrarian · aviso)
+- H1 [Benefício · B06H1 literal] This ancient ritual to open the third eye is why I'll NEVER fall for a lie again.
   > PT: Esse ritual ancestral pra abrir o terceiro olho é o motivo de eu NUNCA mais cair numa mentira.
-- H2 [B06H1 + aviso, validado no B03] This ancient ritual to open the third eye is why I'll never be lied to again. But be warned: once it opens, it never closes.
-  > PT: Esse ritual ancestral pra abrir o terceiro olho é o motivo de eu nunca mais ser enganado. Mas fique avisado: uma vez aberto, nunca mais fecha.
-- H3 [DDV literal] Close your eyes. If all you see is darkness, your third eye is calcified.
-  > PT: Feche os olhos. Se tudo o que você vê é escuridão, o seu terceiro olho está calcificado.
+- H2 [Contrarian · ADL01 "don't watch", ângulo] If you want to keep trusting the people around you, don't watch this video.
+  > PT: Se você quer continuar confiando nas pessoas ao seu redor, não assista a esse vídeo.
+- H3 [Aviso · Melodian, validado no MRC B03] Once your third eye opens, you'll know who's been lying to you. And it never closes.
+  > PT: Quando o seu terceiro olho abre, você descobre quem andou mentindo pra você. E ele nunca mais fecha.
 
 ## Body EN (marcado)
 [SAI] ~~Most people still don't know this, but they all need to decalcify their pineal gland quickly. Because if your pineal gland isn't calcified, my friend, you have no idea what you're capable of.~~
@@ -167,13 +167,13 @@ Mais de 77.000 pessoas já despertaram com ele depois que eu lancei um vídeo mo
 **Big idea:** aterrissagem "cinnamon stick in your kitchen" (B03/B05 validados) + ingredientes com função (Body 04 validado) + Êxodo 30 da VSL V2 (óleo da unção, fragmentos do rabino). É a variação que mais conversa com o fundo do funil.
 **Mexe em:** P1 vira a canela; P4 sai e entra Êxodo 30 com a função dos ingredientes; P8 ganha "and a pinch of cinnamon".
 
-## Hooks
-- H1 [aterrissagem B06 literal] If you have a cinnamon stick in your kitchen, you have 90% of what you need to open your third eye.
+## Hooks (3 ângulos: objeto em casa · escritura · história + promessa)
+- H1 [Objeto · aterrissagem B06 literal] If you have a cinnamon stick in your kitchen, you have 90% of what you need to open your third eye.
   > PT: Se você tem um pau de canela na cozinha, você tem 90% do que precisa pra abrir o seu terceiro olho.
-- H2 [B5 H3, 1-2 palavras] If you have a Bible and a cinnamon stick at home, you have 90% of what you need to open your third eye.
-  > PT: Se você tem uma Bíblia e um pau de canela em casa, você tem 90% do que precisa pra abrir o seu terceiro olho.
-- H3 [H14 literal, reserva] 3 bizarre signs your pineal gland is active and you didn't realize it.
-  > PT: 3 sinais bizarros de que a sua glândula pineal está ativa e você não percebeu.
+- H2 [Escritura · Black Book #20 "changed in [year]" com Êxodo] The recipe to open your third eye is in Exodus 30. Nobody reads that chapter.
+  > PT: A receita pra abrir o seu terceiro olho está em Êxodo 30. Ninguém lê esse capítulo.
+- H3 [História + promessa · H1 SD02 "three years / two minutes", ângulo] It took me thirty years to open my third eye. This cinnamon trick takes two minutes.
+  > PT: Levei trinta anos pra abrir meu terceiro olho. Esse truque com canela leva dois minutos.
 
 ## Body EN (marcado)
 [SAI] ~~Most people still don't know this, but they all need to decalcify their pineal gland quickly. Because if your pineal gland isn't calcified, my friend, you have no idea what you're capable of.~~
@@ -245,13 +245,13 @@ Mais de 77.000 pessoas já despertaram com ele depois que eu lancei um vídeo mo
 **Big idea:** MRC B05 (lucro, "30 anos rezando") + Mateus 6:22 + "ponte de Deus" (Gênesis 32:30, VSL V2) + prova do B08 ("they pray and feel it arrive").
 **Mexe em:** P1 vira a dor da oração; P4 vira Mateus 6:22 / Gênesis 32:30; P5 vira ponte e carta; P9 ganha a prova. Resto intacto.
 
-## Hooks
-- H1 [B06H1, 1-2 palavras] This biblical ritual to open the third eye is why my prayers finally get answered.
-  > PT: Esse ritual bíblico pra abrir o terceiro olho é o motivo das minhas orações finalmente serem atendidas.
-- H2 [H1 "three years / two minutes", ângulo] It took me thirty years of praying to open my third eye, but I'm going to show you how to do it in two minutes.
-  > PT: Levei trinta anos de oração pra abrir meu terceiro olho, mas vou te mostrar como fazer em dois minutos.
-- H3 [B08 H3 literal, validado] This is how you open your pineal gland. Here's something the church never told you.
+## Hooks (3 ângulos: promessa direta + open loop · teste · instrução)
+- H1 [Promessa + open loop · B08 H3 literal, validado] This is how you open your pineal gland. Here's something the church never told you.
   > PT: É assim que você abre a sua glândula pineal. Aqui está algo que a igreja nunca te contou.
+- H2 [Teste · orgânico validado "3-second test"] Here's a 3-second test to find out why your prayers aren't arriving.
+  > PT: Aqui vai um teste de 3 segundos pra descobrir por que as suas orações não estão chegando.
+- H3 [Instrução · orgânico validado "if you need a breakthrough, do this"] If you've been praying for a breakthrough, do this 15-second trick before bed tonight.
+  > PT: Se você anda rezando por uma virada, faça esse truque de 15 segundos antes de dormir hoje.
 
 ## Body EN (marcado)
 [SAI] ~~Most people still don't know this, but they all need to decalcify their pineal gland quickly. Because if your pineal gland isn't calcified, my friend, you have no idea what you're capable of.~~
@@ -325,13 +325,13 @@ Mais de 77.000 pessoas já despertaram com ele depois que eu lancei um vídeo mo
 **Big idea:** de quem o Joe aprendeu, igual à VSL do funil: um rabino de uma pequena comunidade do Brooklyn que guardava fragmentos que o sistema Rockefeller nunca conseguiu comprar; "cuide da ponte de Deus na sua mente"; 3.000 anos de rabino pra rabino; episódio com o Joe Rogan derrubado em 24 horas. Nada de médium, nada de avó.
 **Mexe em:** P1 vira a origem; P4 vira o sistema Rockefeller (2 linhas, limite de conspiração); P9 troca Grammys por "primeira fila dos meus retiros" (VSL). Único hook conspiratório da leva é o H1.
 
-## Hooks
-- H1 [REACT R2 / dispositivo da VSL, ≤15 palavras] They pulled my Rogan episode 24 hours after I showed this finger trick. Just watch.
+## Hooks (3 ângulos: censura/notícia · elite tentou comprar · curiosidade visual)
+- H1 [Notícia/censura · JEFF "this morning" + dispositivo da VSL] They pulled my Rogan episode 24 hours after I showed this finger trick. Just watch.
   > PT: Derrubaram meu episódio com o Rogan 24 horas depois que eu mostrei esse truque dos dedos. Só assistam.
-- H2 [H14 literal] 3 bizarre signs your pineal gland is active and you didn't realize it.
-  > PT: 3 sinais bizarros de que a sua glândula pineal está ativa e você não percebeu.
-- H3 [origem, objeto + ação] A rabbi in Brooklyn showed me a 15-second finger trick the Rockefellers tried to buy.
-  > PT: Um rabino no Brooklyn me mostrou um truque de 15 segundos com os dedos que os Rockefeller tentaram comprar.
+- H2 [Elite · SD02 "Epstein tried to buy the secret", ângulo; único conspiratório do trio] A rabbi in Brooklyn showed me the 15-second trick the Rockefellers tried to buy.
+  > PT: Um rabino no Brooklyn me mostrou o truque de 15 segundos que os Rockefeller tentaram comprar.
+- H3 [Curiosidade visual · VG01 react, mãos em close] Watch my fingers. A Brooklyn rabbi made me promise never to post this trick.
+  > PT: Olha os meus dedos. Um rabino do Brooklyn me fez prometer nunca postar esse truque.
 
 ## Body EN (marcado)
 [SAI] ~~Most people still don't know this, but they all need to decalcify their pineal gland quickly. Because if your pineal gland isn't calcified, my friend, you have no idea what you're capable of.~~
