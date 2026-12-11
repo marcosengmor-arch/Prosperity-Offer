@@ -85,6 +85,8 @@ Regra: o clipe empilhado dura no máximo 6 a 8 s, corta seco pro hook original. 
 | EP4 | B06H1 ("NEVER fall for a lie again") | validado | mesma headline; promessa diferente da lista |
 | EP5 | GC03 caixinha Anderson Cooper (Breaking news / Rockefeller) | escalado | conspiração só no hook, body do Vaticano paga |
 | EP6 (reserva) | VG01 react garrafa levitando | escalado | curiosidade pura, zero conspiração |
+| EP7 | B08 H3 "This is how you open your pineal gland. Here's something the church never told you." → H14 | validado 11/12 (cinematográfico, ROAS 1,42) | promessa direta antes da lista; hook mais simples da conta que validou |
+| EP8 | B08 H2 "Every December, the most powerful men on Earth meet in a forest to perform a ritual on the one organ they made sure you'd never use." → H14 | validado 11/12 (cinematográfico, ROAS 1,61) | conspiração em uma linha, depois lista; não empilhar com outro hook conspiratório |
 
 Fora: SD02 LV3 (empatou, ~110%) e B04H7 (empatou, 92%). Estavam no modelo de outro teste.
 
@@ -105,4 +107,10 @@ Fora: SD02 LV3 (empatou, ~110%) e B04H7 (empatou, 92%). Estavam no modelo de out
 ---
 
 ## Nomenclatura
-`07H02-AV1…AV6` · `07H02-VF1…VF5` · `07H02-H4…H9` · `07H02-EP1…EP6` · `07H02-V1…V5`.
+`07H02-AV1…AV6` · `07H02-VF1…VF5` · `07H02-H4…H9` · `07H02-EP1…EP8` · `07H02-B1` · `07H02-V1…V5`.
+
+## 6. Variação de body (vinda do B08)
+
+| # | Variação | O que muda no 07H02 | Por quê |
+|---|---|---|---|
+| B1 | 07H02 + provas do B08 | Sai "There's a dirty reason nobody talks about this. You've never heard about this at school or on television." e "…including some you would recognize from the Grammys." Entram, depois do parágrafo dos 77.000: "Three days later, women tell me the same thing. For the first time in years, they pray and they feel it arrive. Like someone picked up on the other end." e "Even one skeptic, a woman who doubted every decision and never knew who around her had good or bad intentions, had brutal clarity within a few weeks, and an intuition that felt like a superpower." | A mesma espinha validou 2x: 07 com provocação, B08 com prova. No UGC do Joe (campeão) essa é a única troca de body que vale testar. Copy completa do B08 e cruzamento em `02-ads-validados/11-MRC-B08-INFO-COPY.md`. |
