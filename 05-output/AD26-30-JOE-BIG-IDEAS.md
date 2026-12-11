@@ -1,4 +1,6 @@
-# AD 07H02 — 5 VARIAÇÕES COM BIG IDEAS VALIDADAS (Soul Flush)
+# AD 26 A 30 — 5 ADS NOVOS EM CIMA DO 07H02 COM BIG IDEAS VALIDADAS (Soul Flush)
+
+Numeração oficial: **AD 26** = V1 Sinais · **AD 27** = V2 Mentira · **AD 28** = V3 Canela · **AD 29** = V4 Oração · **AD 30** = V5 Rabino. Hooks de cada um: H1/H2/H3 (ex.: AD 26 H2).
 
 Base: MRC B07-INFO H2 (campeão, ROAS 2,02). Espinha fica: Joe Dispenza em UGC, truque bíblico dos dedos, Vaticano (estátua de 4 m, manuscritos de 3.000 anos, Arquivos Secretos 2019), 77.000, CTA original do 07H02 ($97 / 2 h / deletado 5x).
 Headline fixa em todas: **NATURAL WAY TO OPEN YOUR THIRD EYE**.
@@ -10,7 +12,7 @@ CTA (igual nas 5): o CTA original do 07H02, sem troca.
 
 ---
 
-# V1 — OS 3 SINAIS ENTREGUES NO BODY
+# AD 26 (V1) — OS 3 SINAIS ENTREGUES NO BODY
 
 **Big idea:** lista de 3 sinais (H14 / B04H2 / B02, 3 validações). O hook campeão promete "3 bizarre signs" e o body do 07 só entrega "feche os olhos". V1 fecha o loop: os 3 sinais entram no lugar de "decalcify" e "dirty reason".
 **Mexe em:** P1 e P4 saem; bloco dos sinais entra; P5 ganha uma linha.
@@ -88,7 +90,7 @@ Mais de 77.000 pessoas já despertaram com ele depois que eu lancei um vídeo mo
 
 ---
 
-# V2 — "NUNCA MAIS CAIR NUMA MENTIRA" + AVISO "UMA VEZ ABERTO, NUNCA FECHA"
+# AD 27 (V2) — "NUNCA MAIS CAIR NUMA MENTIRA" + AVISO "UMA VEZ ABERTO, NUNCA FECHA"
 
 **Big idea:** B06H1 (escalado) + aviso do MRC B03 (validado). Desejo nº 1 do público: saber quem mente.
 **Mexe em:** P1 vira aviso; P4 sai; P6 (resultado) vira bloco "lies taste bitter". Resto intacto.
@@ -162,7 +164,7 @@ Mais de 77.000 pessoas já despertaram com ele depois que eu lancei um vídeo mo
 
 ---
 
-# V3 — CANELA / ÊXODO 30 / 4 INGREDIENTES DOS FRAGMENTOS (ponte com a VSL)
+# AD 28 (V3) — CANELA / ÊXODO 30 / 4 INGREDIENTES DOS FRAGMENTOS (ponte com a VSL)
 
 **Big idea:** aterrissagem "cinnamon stick in your kitchen" (B03/B05 validados) + ingredientes com função (Body 04 validado) + Êxodo 30 da VSL V2 (óleo da unção, fragmentos do rabino). É a variação que mais conversa com o fundo do funil.
 **Mexe em:** P1 vira a canela; P4 sai e entra Êxodo 30 com a função dos ingredientes; P8 ganha "and a pinch of cinnamon".
@@ -240,7 +242,7 @@ Mais de 77.000 pessoas já despertaram com ele depois que eu lancei um vídeo mo
 
 ---
 
-# V4 — "SUAS ORAÇÕES NÃO SÃO IGNORADAS, ELAS NÃO CHEGAM" + MATEUS 6:22 + PONTE DE DEUS
+# AD 29 (V4) — "SUAS ORAÇÕES NÃO SÃO IGNORADAS, ELAS NÃO CHEGAM" + MATEUS 6:22 + PONTE DE DEUS
 
 **Big idea:** MRC B05 (lucro, "30 anos rezando") + Mateus 6:22 + "ponte de Deus" (Gênesis 32:30, VSL V2) + prova do B08 ("they pray and feel it arrive").
 **Mexe em:** P1 vira a dor da oração; P4 vira Mateus 6:22 / Gênesis 32:30; P5 vira ponte e carta; P9 ganha a prova. Resto intacto.
@@ -320,7 +322,7 @@ Mais de 77.000 pessoas já despertaram com ele depois que eu lancei um vídeo mo
 
 ---
 
-# V5 — O RABINO DO BROOKLYN, OS FRAGMENTOS E O EPISÓDIO DERRUBADO (origem da VSL V2)
+# AD 30 (V5) — O RABINO DO BROOKLYN, OS FRAGMENTOS E O EPISÓDIO DERRUBADO (origem da VSL V2)
 
 **Big idea:** de quem o Joe aprendeu, igual à VSL do funil: um rabino de uma pequena comunidade do Brooklyn que guardava fragmentos que o sistema Rockefeller nunca conseguiu comprar; "cuide da ponte de Deus na sua mente"; 3.000 anos de rabino pra rabino; episódio com o Joe Rogan derrubado em 24 horas. Nada de médium, nada de avó.
 **Mexe em:** P1 vira a origem; P4 vira o sistema Rockefeller (2 linhas, limite de conspiração); P9 troca Grammys por "primeira fila dos meus retiros" (VSL). Único hook conspiratório da leva é o H1.
@@ -402,8 +404,8 @@ Mais de 77.000 pessoas já despertaram com ele depois que eu lancei um vídeo mo
 
 ---
 
-## Nomenclatura sugerida
-`MRC B07-INFO V1-SINAIS` · `V2-MENTIRA` · `V3-CANELA` · `V4-ORACAO` · `V5-RABINO`, cada um com H1/H2/H3.
+## Nomenclatura oficial
+AD 26 SINAIS · AD 27 MENTIRA · AD 28 CANELA · AD 29 ORACAO · AD 30 RABINO, cada um com H1/H2/H3. Todos: avatar Joe Dispenza UGC, headline NATURAL WAY TO OPEN YOUR THIRD EYE, CTA original do 07H02.
 
 ## Ordem de teste sugerida
-1) V1 (fecha o loop do hook campeão, menor mudança) → 2) V3 (ponte com a VSL) → 3) V4 → 4) V2 → 5) V5 (o único que adiciona conspiração; vai por último de propósito).
+1) AD 26 (fecha o loop do hook campeão, menor mudança) → 2) AD 28 (ponte com a VSL) → 3) AD 29 → 4) AD 27 → 5) AD 30 (o único que adiciona conspiração; vai por último de propósito).

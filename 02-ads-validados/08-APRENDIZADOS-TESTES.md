@@ -49,6 +49,9 @@ Fonte: prints do ClickUp + docs Leva 01, 04, 05 e 06. Só entram aqui ads com re
 - Números (11/12): B07 H2 22 vendas + 4 upsells em $496,91, receita $1.003,28, melhor CPA da conta ($22,59). B08 H2 5 + 1 em $145,14; B08 H3 7 + 2 em $256,62.
 - Decisão tomada: headline fixa "NATURAL WAY TO OPEN YOUR THIRD EYE" nas variações; fecho vira CTA controle B03H1 mantendo $97 / 2 h / deletado 5x (`05-output/AD07H02-CTA-CONTROLE.md`). Variações laterais em `05-output/AD07H02-VARIACOES-LATERAIS.md`.
 
+## AD 26 a 30 (11/12, em produção): 5 ads novos em cima da espinha do 07H02
+Avatar Joe Dispenza UGC, body do truque dos dedos, headline e CTA do 07. Uma big idea validada enxertada em cada: AD 26 Sinais (3 sinais entregues no body) · AD 27 Mentira ("never fall for a lie" + "once it opens, never closes") · AD 28 Canela (Êxodo 30, 4 ingredientes com função) · AD 29 Oração ("prayers aren't arriving", Mateus 6:22, ponte/carta) · AD 30 Rabino (origem da VSL V2: rabino do Brooklyn, fragmentos, Rogan derrubado). 3 hooks por ad, 3 ângulos distintos, sem repetição entre ads. Copy em `05-output/AD26-30-JOE-BIG-IDEAS.md`. Resultado: pendente.
+
 ## Regras pra próxima leva
 - Avatar sempre da lista validada (`03-personagens/07-avatares-validados.md`), UGC. Mulher comum/médium de bairro ou Joe Dispenza (campeão 07H02); Theresa só com body já dela.
 - Corpo em primeira pessoa com uma cena física (onde estava, o que fez com as mãos, o que ouviu).

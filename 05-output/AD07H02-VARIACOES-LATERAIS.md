@@ -109,7 +109,11 @@ Fora: SD02 LV3 (empatou, ~110%) e B04H7 (empatou, 92%). Estavam no modelo de out
 ## Nomenclatura
 `07H02-AV1…AV6` · `07H02-VF1…VF5` · `07H02-H4…H9` · `07H02-EP1…EP8` · `07H02-B1` · `07H02-V1…V5`.
 
-## 6. Variação de body (vinda do B08)
+## 6. Variação de body
+
+Os 5 ads novos em cima da espinha do 07 (big ideas validadas) estão numerados AD 26 a 30 em `05-output/AD26-30-JOE-BIG-IDEAS.md`. Abaixo fica só a troca de provas vinda do B08.
+
+### 6a. Vinda do B08
 
 | # | Variação | O que muda no 07H02 | Por quê |
 |---|---|---|---|
