@@ -18,6 +18,32 @@
 
   
 
+**\> B08 H3 (11/12, cinematográfico, ROAS 1,42):**
+
+This is how you open your pineal gland. Here's something the church never told you.
+
+Angulo: Promessa direta + open loop (igreja)
+
+  
+
+**\> B08 H2 (11/12, cinematográfico, ROAS 1,61):**
+
+Every December, the most powerful men on Earth meet in a forest to perform a ritual on the one organ they made sure you'd never use.
+
+Angulo: Conspiração/elite em uma linha (Bohemian Grove) + órgão escondido
+
+  
+
+**\> B07 H2 = 07H02 (11/12, UGC Joe Dispenza, campeão ROAS 2,02):**
+
+3 bizarre signs your pineal gland is active and you didn't realize it.
+
+Angulo: Lista (3ª validação do H14)
+
+
+
+  
+
 **\> H1:**
 
 It took me three years to open my third eye, but I'm going to show you how to do it in two minutes.
