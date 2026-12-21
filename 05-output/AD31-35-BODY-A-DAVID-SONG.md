@@ -30,13 +30,13 @@
 **Mexe em:** entra um bloco novo antes do Body A; a frase do Vaticano ganha "took the book out and left the quote in"; a frase da escola vira "nobody told you where it came from". Resto literal.
 **Nota:** substituiu a versão "formato podcast", que era réplica do escalado (mesmo body, formato e avatar sósia). Formato podcast fica pra outra leva, com entrevistadora validada.
 
-## Hooks (3 ângulos: versículo como prova · "have you ever noticed" · confissão)
+## Hooks (3 ângulos: versículo como prova · objeto em casa · teste) · 1 conspiração no trio (H1)
 - H1 [Versículo · prova] Your Bible quotes a book they removed from your Bible. Jude 14. Go look.
   > PT: A sua Bíblia cita um livro que tiraram da sua Bíblia. Judas 14. Vai conferir.
-- H2 [Black Book #31 · "have you ever noticed"] Have you ever noticed Jude 14 quotes a prophecy that's nowhere else in your Bible?
-  > PT: Já reparou que Judas 14 cita uma profecia que não está em nenhum outro lugar da sua Bíblia?
-- H3 [Confissão] The book they took out of your Bible was about a man whose eyes God opened. I read it.
-  > PT: O livro que tiraram da sua Bíblia era sobre um homem cujos olhos Deus abriu. Eu li.
+- H2 [Objeto em casa · base "cinnamon stick in your kitchen"] If you have a Bible at home, you have the proof. Jude, verse 14.
+  > PT: Se você tem uma Bíblia em casa, você tem a prova. Judas, versículo 14.
+- H3 [Teste · base DDV "close your eyes"] Close your eyes. If you only see darkness, read Jude 14 tonight.
+  > PT: Feche os olhos. Se você só vê escuridão, leia Judas 14 hoje à noite.
 
 ## Body EN (marcado)
 [HOOK]
@@ -97,13 +97,13 @@ Tudo o que você precisa fazer é este truque bíblico com os dedos, e o seu ter
 **Avatar:** Joe Dispenza, UGC, igual ao 07. Bíblia aberta na mão nos primeiros segundos.
 **Mexe em:** entra um bloco novo antes do Body A; a frase do Vaticano ganha um fecho; "closed and locked" vira "selo apagado"; a frase da escola sai. Resto literal.
 
-## Hooks (3 ângulos: versículo como objeto · medo invertido · teste)
+## Hooks (3 ângulos: versículo · abertura "most people still don't know" · teste)
 - H1 [Versículo · objeto] Revelation 22:4 says God's name is on your forehead. Nobody told you it's a gland.
   > PT: Apocalipse 22:4 diz que o nome de Deus está na sua testa. Ninguém te contou que é uma glândula.
-- H2 [Medo invertido] They taught you to fear a mark on your forehead. Here's the one God put there first.
-  > PT: Te ensinaram a temer uma marca na testa. Esta é a que Deus colocou lá primeiro.
-- H3 [Teste] Close your eyes and touch the center of your forehead. If you feel nothing, your seal went dark.
-  > PT: Feche os olhos e toque o centro da sua testa. Se não sentir nada, o seu selo apagou.
+- H2 [Abertura DS · base "Most people still don't know this, but…" (validada 3x + Body 04)] Most Christians still don't know this, but God's seal on your forehead can go dark.
+  > PT: A maioria dos cristãos ainda não sabe disso, mas o selo de Deus na sua testa pode apagar.
+- H3 [Teste · base DDV + B04 "dois dedos"] Close your eyes. Touch the center of your forehead. Feel nothing? Your seal went dark.
+  > PT: Feche os olhos. Toque o centro da sua testa. Não sente nada? O seu selo apagou.
 
 ## Body EN (marcado)
 [HOOK]
@@ -164,13 +164,13 @@ Tudo o que você precisa fazer é este truque bíblico com os dedos, e o seu ter
 **Avatar:** Joe Dispenza, UGC, igual ao 07. Nota de 1 dólar na mão, virada pro verso, nos primeiros segundos.
 **Mexe em:** entra um bloco novo antes do Body A; a frase do Vaticano encolhe e ganha os banqueiros; a frase da escola vira "that was the point"; o bloco do 1% ganha uma frase. Resto literal.
 
-## Hooks (3 ângulos: objeto · "might get me canceled" · teste)
-- H1 [Objeto] There's an open third eye printed on every dollar in your wallet. Here's why they put it there.
-  > PT: Tem um terceiro olho aberto impresso em cada dólar da sua carteira. É por isso que colocaram ele lá.
-- H2 [Black Book #15] This might get me canceled, but the eye on the dollar bill isn't decoration.
-  > PT: Isso pode me cancelar, mas o olho na nota de dólar não é enfeite.
-- H3 [Teste] Take out a dollar bill. The eye above the pyramid is the gland they shut down in you.
-  > PT: Pegue uma nota de dólar. O olho em cima da pirâmide é a glândula que eles desligaram em você.
+## Hooks (3 ângulos: objeto em casa · fofoca · ação) · 1 conspiração no trio (H1)
+- H1 [Objeto em casa · base "cinnamon stick in your kitchen"] There's a third eye printed on every dollar in your wallet. Here's why.
+  > PT: Tem um terceiro olho impresso em cada dólar da sua carteira. Eis o porquê.
+- H2 [Fofoca · base JEFF "you're not going to believe what happened this morning"] You're not going to believe what I found on a dollar bill this morning.
+  > PT: Você não vai acreditar no que eu encontrei numa nota de dólar hoje de manhã.
+- H3 [Ação/teste · base DDV] Take out a dollar bill. That eye above the pyramid is inside your skull.
+  > PT: Pegue uma nota de dólar. Aquele olho em cima da pirâmide está dentro do seu crânio.
 
 ## Body EN (marcado)
 [HOOK]
@@ -231,13 +231,13 @@ Tudo o que você precisa fazer é este truque bíblico com os dedos, e o seu ter
 **Avatar:** IntuitiveKB, UGC, em casa, falando pra câmera. Regra: avatar é só rosto e cenário, voz da copy é a dos validados.
 **Mexe em:** "silence me" → "silence him"; "I released" → "he released"; CTA em 3ª pessoa. Nada mais.
 
-## Hooks (3 ângulos: testemunho · contrarian · número)
-- H1 [Testemunho] I watched a neuroscientist do this finger trick on a podcast. My third eye opened before the episode ended.
-  > PT: Eu vi um neurocientista fazer esse truque com os dedos num podcast. Meu terceiro olho abriu antes do episódio acabar.
+## Hooks (3 ângulos: ritual + resultado · contrarian · gesto)
+- H1 [Ritual + resultado · base B06H1] This finger trick from a neuroscientist's podcast is why my third eye finally opened.
+  > PT: Esse truque com os dedos do podcast de um neurocientista é o motivo do meu terceiro olho finalmente ter aberto.
 - H2 [Contrarian] If you'd rather keep seeing darkness when you close your eyes, scroll past this.
   > PT: Se você prefere continuar vendo escuridão quando fecha os olhos, passa reto.
-- H3 [Número] 77,000 people did this 15-second finger trick. I was number 77,001. Here's what happened.
-  > PT: 77.000 pessoas fizeram esse truque de 15 segundos com os dedos. Eu fui a número 77.001. Olha o que aconteceu.
+- H3 [Gesto · base B04 "dois dedos entre as sobrancelhas"] Put two fingers between your eyebrows. Feel that pressure? A neuroscientist showed me what it is.
+  > PT: Coloque dois dedos entre as sobrancelhas. Sente essa pressão? Um neurocientista me mostrou o que é.
 
 ## Body EN (marcado)
 [HOOK]
@@ -293,10 +293,10 @@ Este vídeo curto está disponível no botão Saiba Mais abaixo. Ele cobra $97 p
 **Mexe em:** entra um bloco novo antes do Body A; "closed and locked" ganha a crosta; a frase da escola vira a pergunta "who put it there"; o bloco do truque ganha "once the crust is gone". Resto literal.
 
 ## Hooks (3 ângulos: causa · metáfora · falsa proteção)
-- H1 [Causa · objeto] The water you drank from the tap this morning is why your third eye won't open.
-  > PT: A água que você bebeu da torneira hoje de manhã é o motivo do seu terceiro olho não abrir.
-- H2 [Metáfora] Your pineal gland is supposed to be soft. Yours is hard as a rock. Here's the 15-second fix.
-  > PT: A sua glândula pineal deveria ser macia. A sua está dura como pedra. Aqui está o conserto de 15 segundos.
+- H1 [Causa · base VG08 "tap water" + JEFF "this morning"] The tap water you drank this morning is why your third eye won't open.
+  > PT: A água da torneira que você bebeu hoje de manhã é o motivo do seu terceiro olho não abrir.
+- H2 [Metáfora · base "if it's hard as a rock, it won't work"] Your pineal gland should be soft. Yours is hard as a rock. Here's the fix.
+  > PT: A sua glândula pineal deveria ser macia. A sua está dura como pedra. Aqui está o conserto.
 - H3 [Falsa proteção] Dentists call it protection. It's the reason your third eye has been shut since childhood.
   > PT: Os dentistas chamam de proteção. É o motivo do seu terceiro olho estar fechado desde criança.
 
@@ -356,5 +356,5 @@ Tudo o que você precisa fazer é este truque bíblico com os dedos, e, assim qu
 ## Ordem de teste sugerida
 35 (mecanismo, é a nossa espinha) → 33 (dólar) → 31 (livro removido) → 32 (selo) → 34 (avatar).
 
-## Checagem de repetição
-Hooks: nenhum literal dos 01–30, do 07 (H14) nem dos 3 do David Song. Bases usadas: versículo como prova, "have you ever noticed" (#31), confissão de leitura, versículo-objeto, medo invertido, teste de toque, objeto no bolso, Black Book #15, teste de nota, testemunho de podcast, contrarian (variante, não o ADL01 literal), número, causa-água, metáfora pedra, falsa proteção. Corpo: AD 28 (Êxodo 30) e AD 20 (cartaz de 1950) não se repetem; o 35 não cita ingrediente nem campanha.
+## Checagem de repetição e base
+Hooks: todos em estrutura validada nossa ou dos escalados do David Song, ≤15 palavras, objeto ou ação em cada um, 1 conspiração por trio, 3 estruturas distintas por ad. Bases: B08 H3 (31 H1, 32 H1), cinnamon "na sua cozinha" (31 H2, 33 H1), DDV "feche os olhos" (31 H3, 32 H3, 33 H3), abertura DS "most people still don't know" (32 H2), JEFF "this morning" (33 H2), B06H1 ritual + resultado (34 H1), ADL01 contrarian (34 H2), B04 dois dedos (34 H3), VG08 água/criança (35 H1, 35 H3), metáfora "hard as a rock" (35 H2). Nenhum literal dos 01–30, do 07 nem dos 3 do David Song. Corpo: AD 28 (Êxodo 30) e AD 20 (cartaz de 1950) não se repetem; o 35 não cita ingrediente nem campanha.
