@@ -4,6 +4,7 @@
 **Headline fixa:** `NATURAL WAY TO OPEN YOUR THIRD EYE`.
 **CTA em todos:** o CTA do próprio Body A, literal (abaixo). No AD 34 (avatar feminino) vira 3ª pessoa: "he charges", "he's making", "after he released".
 **Regra da leva:** hook é hook (3 por ad, ângulos distintos, nenhum repetido com 07, 01–30 nem entre si). A variante de cada ad é no CORPO: 31 ângulo bíblico (livro removido) · 32 ângulo bíblico (selo na testa) · 33 ângulo conspiração (dólar) · 34 avatar · 35 mecanismo.
+**ABT:** o Body A é And (promessa + origem) → But (Vaticano, escola, "fechado e travado", 1%) → Therefore (truque, 2019, 77.000, CTA). Todo bloco novo entra no tempo certo: contexto no topo (And), conflito junto do Vaticano/travado (But), nada de problema antes da promessa. Conectores explícitos: "And", "But", "So".
 **Marcação:** `[MANTIDO]` = Body A literal · `[SAI]` = removido · `[NOVO]` = texto novo · `[TROCA]` = frase do Body A com troca mínima · `[Q]` = pergunta do entrevistador (no UGC vira pergunta retórica na boca de quem fala, como no 07).
 
 ## Body A (referência, EN)
@@ -25,10 +26,11 @@
 
 # AD 31 — ÂNGULO BÍBLICO: O LIVRO QUE TIRARAM DA SUA BÍBLIA (Judas 1:14 / Enoque)
 
-**Eixo:** ângulo. A sua Bíblia cita o Livro de Enoque em Judas 1:14, e o livro não está nela. Enoque é descrito como "o homem cujos olhos Deus abriu" (1 Enoque 1:2). Tiraram o livro e deixaram a citação. Você lê a citação todo ano sem saber de onde veio.
+**Eixo:** ângulo. A sua Bíblia cita o Livro de Enoque em Judas 1:14, e o livro não está nela. Enoque é descrito como "o homem cujos olhos Deus abriu" (1 Enoque 1:2). Tiraram o livro e deixaram a citação.
+**ABT:** AND = Judas cita Enoque, o homem cujos olhos Deus abriu + promessa do Body A · BUT = o Vaticano escondeu, tirou o livro e deixou a citação, você leu todo ano sem saber · THEREFORE = o truque, 2019, 77.000, CTA.
 **Avatar:** Joe Dispenza, UGC, igual ao 07. Bíblia aberta em Judas nos primeiros segundos.
-**Mexe em:** entra um bloco novo antes do Body A; a frase do Vaticano ganha "took the book out and left the quote in"; a frase da escola vira "nobody told you where it came from". Resto literal.
-**Nota:** substituiu a versão "formato podcast", que era réplica do escalado (mesmo body, formato e avatar sósia). Formato podcast fica pra outra leva, com entrevistadora validada.
+**Mexe em:** entra um bloco de contexto antes do Body A (só AND); o conflito do livro removido entra na linha do Vaticano (BUT); a frase da escola vira "nobody told you where it came from". Resto literal.
+**Nota:** substituiu a versão "formato podcast", que era réplica do escalado. Formato podcast fica pra outra leva, com entrevistadora validada.
 
 ## Hooks (3 ângulos: versículo como prova · "have you ever noticed" · confissão)
 - H1 [Versículo · prova] Your Bible quotes a book they removed from your Bible. Jude 14. Go look.
@@ -41,32 +43,32 @@
 ## Body EN (marcado)
 [HOOK]
 
-[NOVO] Open your Bible to Jude, verse 14. "Enoch, the seventh from Adam, prophesied…" That's a quote. From the Book of Enoch. Now try to find the Book of Enoch in your Bible. It's not there. They took the book out and left the quote in. And the first thing that book says about Enoch is that he was a man whose eyes God had opened.
+[NOVO · AND] Open your Bible to Jude, verse 14. "Enoch, the seventh from Adam, prophesied…" That's a quote from the Book of Enoch. And the first thing that book says about Enoch is that he was a man whose eyes God had opened.
 
-[MANTIDO] It's time for every American to awaken their third eye. While the Vatican tries to silence me, I'm going to show for the last time this biblical trick with the fingers that awakens this brain structure in just a few seconds.
+[MANTIDO · AND] It's time for every American to awaken their third eye. While the Vatican tries to silence me, I'm going to show for the last time this biblical trick with the fingers that awakens this brain structure in just a few seconds.
 
 [Q → retórica] [MANTIDO] Why has this never been made public?
 
-[TROCA] This ritual is described in sacred manuscripts that are more than 3,000 years old. It awakens this gland which scientists call the pineal, and ancient civilizations called the third eye. The Vatican has hidden this all this time while building a 4-meter statue to symbolize this gland, **and while leaving the one book that explained it out of your Bible.**
+[MANTIDO] This ritual is described in sacred manuscripts that are more than 3,000 years old. It awakens this gland which scientists call the pineal, and ancient civilizations called the third eye. The Vatican has hidden this all this time while building a 4-meter statue to symbolize this gland.
 
-[TROCA] ~~I've never heard about this at school or on television.~~ **You've read that quote in Jude every year of your life. Nobody told you where it came from.**
+[NOVO · BUT] **But try to find the Book of Enoch in your Bible. It's not there. They took the book out and left the quote in.** ~~I've never heard about this at school or on television.~~ **You've read that quote in Jude every year of your life, and nobody told you where it came from.**
 
-[MANTIDO] And isn't it too much of a coincidence that the gland responsible for the strongest spiritual abilities is the one you were never taught to awaken? If you close your eyes and see only darkness, it's because your inner eye is closed and locked. When it is open, impossible things become possible, and a healing intuition, manifestation, and law of attraction energy begins to take over you automatically. Only 1% of people have this inner eye open. They are the ones who control the banks, the media, the economy, and most of us.
+[MANTIDO · BUT] And isn't it too much of a coincidence that the gland responsible for the strongest spiritual abilities is the one you were never taught to awaken? If you close your eyes and see only darkness, it's because your inner eye is closed and locked. When it is open, impossible things become possible, and a healing intuition, manifestation, and law of attraction energy begins to take over you automatically. Only 1% of people have this inner eye open. They are the ones who control the banks, the media, the economy, and most of us.
 
 [Q → retórica] [MANTIDO] And how do you activate this eye?
 
-[MANTIDO] All you have to do is perform this biblical trick with your fingers, and your third eye will open right in the center of your skull. This was leaked in the Vatican Secret Archives exhibition in 2019. More than 77,000 people have already awakened with it after I released a video showing every step of this trick.
+[MANTIDO · THEREFORE] All you have to do is perform this biblical trick with your fingers, and your third eye will open right in the center of your skull. This was leaked in the Vatican Secret Archives exhibition in 2019. More than 77,000 people have already awakened with it after I released a video showing every step of this trick.
 
 [CTA Body A]
 
 ## Body EN (limpo, produção)
 (HOOK)
 
-Open your Bible to Jude, verse 14. "Enoch, the seventh from Adam, prophesied…" That's a quote. From the Book of Enoch. Now try to find the Book of Enoch in your Bible. It's not there. They took the book out and left the quote in. And the first thing that book says about Enoch is that he was a man whose eyes God had opened.
+Open your Bible to Jude, verse 14. "Enoch, the seventh from Adam, prophesied…" That's a quote from the Book of Enoch. And the first thing that book says about Enoch is that he was a man whose eyes God had opened.
 
 It's time for every American to awaken their third eye. While the Vatican tries to silence me, I'm going to show for the last time this biblical trick with the fingers that awakens this brain structure in just a few seconds. Why has this never been made public?
 
-This ritual is described in sacred manuscripts that are more than 3,000 years old. It awakens this gland which scientists call the pineal, and ancient civilizations called the third eye. The Vatican has hidden this all this time while building a 4-meter statue to symbolize this gland, and while leaving the one book that explained it out of your Bible. You've read that quote in Jude every year of your life. Nobody told you where it came from.
+This ritual is described in sacred manuscripts that are more than 3,000 years old. It awakens this gland which scientists call the pineal, and ancient civilizations called the third eye. The Vatican has hidden this all this time while building a 4-meter statue to symbolize this gland. But try to find the Book of Enoch in your Bible. It's not there. They took the book out and left the quote in. You've read that quote in Jude every year of your life, and nobody told you where it came from.
 
 And isn't it too much of a coincidence that the gland responsible for the strongest spiritual abilities is the one you were never taught to awaken? If you close your eyes and see only darkness, it's because your inner eye is closed and locked. When it is open, impossible things become possible, and a healing intuition, manifestation, and law of attraction energy begins to take over you automatically. Only 1% of people have this inner eye open. They are the ones who control the banks, the media, the economy, and most of us. And how do you activate this eye?
 
@@ -77,11 +79,11 @@ All you have to do is perform this biblical trick with your fingers, and your th
 ## Body PT
 (HOOK)
 
-Abra a sua Bíblia em Judas, versículo 14. "Enoque, o sétimo depois de Adão, profetizou…" Isso é uma citação. Do Livro de Enoque. Agora tente achar o Livro de Enoque na sua Bíblia. Ele não está lá. Tiraram o livro e deixaram a citação. E a primeira coisa que esse livro diz sobre Enoque é que ele era um homem cujos olhos Deus tinha aberto.
+Abra a sua Bíblia em Judas, versículo 14. "Enoque, o sétimo depois de Adão, profetizou…" Isso é uma citação do Livro de Enoque. E a primeira coisa que esse livro diz sobre Enoque é que ele era um homem cujos olhos Deus tinha aberto.
 
 Está na hora de todo americano despertar o seu terceiro olho. Enquanto o Vaticano tenta me silenciar, eu vou mostrar pela última vez este truque bíblico com os dedos que desperta esta estrutura do cérebro em poucos segundos. Por que isso nunca foi divulgado?
 
-Este ritual está descrito em manuscritos sagrados com mais de 3.000 anos. Ele desperta esta glândula, que os cientistas chamam de pineal e as civilizações antigas chamavam de terceiro olho. O Vaticano escondeu isso todo esse tempo enquanto construía uma estátua de 4 metros para simbolizar esta glândula, e enquanto deixava fora da sua Bíblia o único livro que explicava isso. Você leu aquela citação em Judas todos os anos da sua vida. Ninguém te contou de onde ela veio.
+Este ritual está descrito em manuscritos sagrados com mais de 3.000 anos. Ele desperta esta glândula, que os cientistas chamam de pineal e as civilizações antigas chamavam de terceiro olho. O Vaticano escondeu isso todo esse tempo enquanto construía uma estátua de 4 metros para simbolizar esta glândula. Mas tente achar o Livro de Enoque na sua Bíblia. Ele não está lá. Tiraram o livro e deixaram a citação. Você leu aquela citação em Judas todos os anos da sua vida, e ninguém te contou de onde ela veio.
 
 E não é coincidência demais que a glândula responsável pelas habilidades espirituais mais fortes seja justamente aquela que você nunca foi ensinado a despertar? Se você fecha os olhos e vê só escuridão, é porque o seu olho interior está fechado e travado. Quando ele está aberto, coisas impossíveis se tornam possíveis, e uma energia de intuição de cura, manifestação e lei da atração começa a tomar conta de você automaticamente. Só 1% das pessoas tem este olho interior aberto. São elas que controlam os bancos, a mídia, a economia e a maioria de nós. E como se ativa este olho?
 
@@ -161,8 +163,9 @@ Tudo o que você precisa fazer é este truque bíblico com os dedos, e o seu ter
 # AD 33 — ÂNGULO CONSPIRAÇÃO: O OLHO NA NOTA DE 1 DÓLAR
 
 **Eixo:** ângulo. O 1% que controla os bancos imprimiu o olho em cima da pirâmide na própria nota. Você carrega o símbolo deles no bolso todo dia e nunca te ensinaram o que é. O inimigo muda de Vaticano pra banqueiros; o Vaticano vira uma linha.
+**ABT:** AND = a nota na mão, o olho sobre a pirâmide, promessa do Body A · BUT = o Vaticano fez a estátua, os banqueiros imprimiram no dinheiro, ninguém explicou, o 1% pôs ali pra você ver mil vezes e nunca perguntar · THEREFORE = truque, 2019, 77.000, CTA.
 **Avatar:** Joe Dispenza, UGC, igual ao 07. Nota de 1 dólar na mão, virada pro verso, nos primeiros segundos.
-**Mexe em:** entra um bloco novo antes do Body A; a frase do Vaticano encolhe e ganha os banqueiros; a frase da escola vira "that was the point"; o bloco do 1% ganha uma frase. Resto literal.
+**Mexe em:** entra um bloco de contexto antes do Body A (só AND); a frase do Vaticano encolhe e ganha os banqueiros (BUT); a frase da escola vira "that was the point"; o bloco do 1% ganha duas frases. Resto literal.
 
 ## Hooks (3 ângulos: objeto · "might get me canceled" · teste)
 - H1 [Objeto] There's an open third eye printed on every dollar in your wallet. Here's why they put it there.
@@ -175,34 +178,34 @@ Tudo o que você precisa fazer é este truque bíblico com os dedos, e o seu ter
 ## Body EN (marcado)
 [HOOK]
 
-[NOVO] Take a one dollar bill out of your wallet. Turn it over. Above the pyramid there's an eye. Not a decoration. The men who designed your money put the one thing they never wanted you to understand right in your hand.
+[NOVO · AND] Take a one dollar bill out of your wallet. Turn it over. Above the pyramid there's an eye. And it's not a decoration.
 
-[MANTIDO] It's time for every American to awaken their third eye. While the Vatican tries to silence me, I'm going to show for the last time this biblical trick with the fingers that awakens this brain structure in just a few seconds.
+[MANTIDO · AND] It's time for every American to awaken their third eye. While the Vatican tries to silence me, I'm going to show for the last time this biblical trick with the fingers that awakens this brain structure in just a few seconds.
 
 [Q → retórica] [MANTIDO] Why has this never been made public?
 
-[TROCA] This ritual is described in sacred manuscripts that are more than 3,000 years old. It awakens this gland which scientists call the pineal, and ancient civilizations called the third eye. **The Vatican built a 4-meter statue of it. The bankers printed it on your money.**
+[TROCA · BUT] This ritual is described in sacred manuscripts that are more than 3,000 years old. It awakens this gland which scientists call the pineal, and ancient civilizations called the third eye. **The Vatican built a 4-meter statue of it. But the bankers went further: they printed it on your money.**
 
-[TROCA] ~~I've never heard about this at school or on television.~~ **Nobody explained that eye to you at school. That was the point.**
+[TROCA · BUT] ~~I've never heard about this at school or on television.~~ **Nobody explained that eye to you at school. That was the point.**
 
-[TROCA] And isn't it too much of a coincidence that the gland responsible for the strongest spiritual abilities is the one you were never taught to awaken? If you close your eyes and see only darkness, it's because your inner eye is closed and locked. When it is open, impossible things become possible, and a healing intuition, manifestation, and law of attraction energy begins to take over you automatically. Only 1% of people have this inner eye open. They are the ones who control the banks, the media, the economy, and most of us. **They put the eye on the money so you would see it a thousand times and never once ask what it means.**
+[TROCA · BUT] And isn't it too much of a coincidence that the gland responsible for the strongest spiritual abilities is the one you were never taught to awaken? If you close your eyes and see only darkness, it's because your inner eye is closed and locked. When it is open, impossible things become possible, and a healing intuition, manifestation, and law of attraction energy begins to take over you automatically. Only 1% of people have this inner eye open. They are the ones who control the banks, the media, the economy, and most of us. **They put the eye on the money so you would see it a thousand times and never once ask what it means. The one thing they never wanted you to understand, right in your hand.**
 
 [Q → retórica] [MANTIDO] And how do you activate this eye?
 
-[MANTIDO] All you have to do is perform this biblical trick with your fingers, and your third eye will open right in the center of your skull. This was leaked in the Vatican Secret Archives exhibition in 2019. More than 77,000 people have already awakened with it after I released a video showing every step of this trick.
+[MANTIDO · THEREFORE] All you have to do is perform this biblical trick with your fingers, and your third eye will open right in the center of your skull. This was leaked in the Vatican Secret Archives exhibition in 2019. More than 77,000 people have already awakened with it after I released a video showing every step of this trick.
 
 [CTA Body A]
 
 ## Body EN (limpo, produção)
 (HOOK)
 
-Take a one dollar bill out of your wallet. Turn it over. Above the pyramid there's an eye. Not a decoration. The men who designed your money put the one thing they never wanted you to understand right in your hand.
+Take a one dollar bill out of your wallet. Turn it over. Above the pyramid there's an eye. And it's not a decoration.
 
 It's time for every American to awaken their third eye. While the Vatican tries to silence me, I'm going to show for the last time this biblical trick with the fingers that awakens this brain structure in just a few seconds. Why has this never been made public?
 
-This ritual is described in sacred manuscripts that are more than 3,000 years old. It awakens this gland which scientists call the pineal, and ancient civilizations called the third eye. The Vatican built a 4-meter statue of it. The bankers printed it on your money. Nobody explained that eye to you at school. That was the point.
+This ritual is described in sacred manuscripts that are more than 3,000 years old. It awakens this gland which scientists call the pineal, and ancient civilizations called the third eye. The Vatican built a 4-meter statue of it. But the bankers went further: they printed it on your money. Nobody explained that eye to you at school. That was the point.
 
-And isn't it too much of a coincidence that the gland responsible for the strongest spiritual abilities is the one you were never taught to awaken? If you close your eyes and see only darkness, it's because your inner eye is closed and locked. When it is open, impossible things become possible, and a healing intuition, manifestation, and law of attraction energy begins to take over you automatically. Only 1% of people have this inner eye open. They are the ones who control the banks, the media, the economy, and most of us. They put the eye on the money so you would see it a thousand times and never once ask what it means. And how do you activate this eye?
+And isn't it too much of a coincidence that the gland responsible for the strongest spiritual abilities is the one you were never taught to awaken? If you close your eyes and see only darkness, it's because your inner eye is closed and locked. When it is open, impossible things become possible, and a healing intuition, manifestation, and law of attraction energy begins to take over you automatically. Only 1% of people have this inner eye open. They are the ones who control the banks, the media, the economy, and most of us. They put the eye on the money so you would see it a thousand times and never once ask what it means. The one thing they never wanted you to understand, right in your hand. And how do you activate this eye?
 
 All you have to do is perform this biblical trick with your fingers, and your third eye will open right in the center of your skull. This was leaked in the Vatican Secret Archives exhibition in 2019. More than 77,000 people have already awakened with it after I released a video showing every step of this trick.
 
@@ -211,13 +214,13 @@ All you have to do is perform this biblical trick with your fingers, and your th
 ## Body PT
 (HOOK)
 
-Tire uma nota de um dólar da carteira. Vire ela. Em cima da pirâmide tem um olho. Não é enfeite. Os homens que desenharam o seu dinheiro colocaram a única coisa que eles nunca quiseram que você entendesse bem na sua mão.
+Tire uma nota de um dólar da carteira. Vire ela. Em cima da pirâmide tem um olho. E não é enfeite.
 
 Está na hora de todo americano despertar o seu terceiro olho. Enquanto o Vaticano tenta me silenciar, eu vou mostrar pela última vez este truque bíblico com os dedos que desperta esta estrutura do cérebro em poucos segundos. Por que isso nunca foi divulgado?
 
-Este ritual está descrito em manuscritos sagrados com mais de 3.000 anos. Ele desperta esta glândula, que os cientistas chamam de pineal e as civilizações antigas chamavam de terceiro olho. O Vaticano construiu uma estátua de 4 metros dela. Os banqueiros imprimiram ela no seu dinheiro. Ninguém te explicou aquele olho na escola. Essa era a intenção.
+Este ritual está descrito em manuscritos sagrados com mais de 3.000 anos. Ele desperta esta glândula, que os cientistas chamam de pineal e as civilizações antigas chamavam de terceiro olho. O Vaticano construiu uma estátua de 4 metros dela. Mas os banqueiros foram além: imprimiram ela no seu dinheiro. Ninguém te explicou aquele olho na escola. Essa era a intenção.
 
-E não é coincidência demais que a glândula responsável pelas habilidades espirituais mais fortes seja justamente aquela que você nunca foi ensinado a despertar? Se você fecha os olhos e vê só escuridão, é porque o seu olho interior está fechado e travado. Quando ele está aberto, coisas impossíveis se tornam possíveis, e uma energia de intuição de cura, manifestação e lei da atração começa a tomar conta de você automaticamente. Só 1% das pessoas tem este olho interior aberto. São elas que controlam os bancos, a mídia, a economia e a maioria de nós. Colocaram o olho no dinheiro para você ver mil vezes e nunca perguntar o que significa. E como se ativa este olho?
+E não é coincidência demais que a glândula responsável pelas habilidades espirituais mais fortes seja justamente aquela que você nunca foi ensinado a despertar? Se você fecha os olhos e vê só escuridão, é porque o seu olho interior está fechado e travado. Quando ele está aberto, coisas impossíveis se tornam possíveis, e uma energia de intuição de cura, manifestação e lei da atração começa a tomar conta de você automaticamente. Só 1% das pessoas tem este olho interior aberto. São elas que controlam os bancos, a mídia, a economia e a maioria de nós. Colocaram o olho no dinheiro para você ver mil vezes e nunca perguntar o que significa. A única coisa que eles nunca quiseram que você entendesse, bem na sua mão. E como se ativa este olho?
 
 Tudo o que você precisa fazer é este truque bíblico com os dedos, e o seu terceiro olho vai se abrir bem no centro do seu crânio. Isso vazou na exposição dos Arquivos Secretos do Vaticano em 2019. Mais de 77.000 pessoas já despertaram com ele depois que eu soltei um vídeo mostrando cada passo deste truque.
 
@@ -289,8 +292,9 @@ Este vídeo curto está disponível no botão Saiba Mais abaixo. Ele cobra $97 p
 # AD 35 — MECANISMO: A CROSTA DE FLÚOR
 
 **Eixo:** mecanismo. O Body A diz que o olho está "fechado e travado" mas não diz por quê. Entra a espinha da nossa VSL: a pineal calcificada pelo flúor da torneira, "se está dura como pedra, não funciona", e o truque dos dedos só funciona depois de dissolver a crosta. Sem citar ingrediente (AD 28 já fez Êxodo 30). Vaticano, 1%, 2019 e 77.000 ficam.
-**Avatar:** Joe Dispenza, UGC, igual ao 07. Copo d'água na mão nos primeiros segundos.
-**Mexe em:** entra um bloco novo antes do Body A; "closed and locked" ganha a crosta; a frase da escola vira a pergunta "who put it there"; o bloco do truque ganha "once the crust is gone". Resto literal.
+**ABT:** AND = promessa e origem do Body A, intactas no topo · BUT = Vaticano, escola, "fechado e travado" e, logo ali, a crosta (por que está travado), 1% que "não bebe o que você bebe" · THEREFORE = "So all you have to do…", truque, "once the crust dissolves", 2019, 77.000, CTA.
+**Avatar:** Joe Dispenza, UGC, igual ao 07. Copo d'água na mão quando fala da torneira.
+**Mexe em:** topo igual ao escalado (hook + "It's time…"); o bloco da crosta entra depois de "closed and locked", dentro do BUT; o 1% ganha "they don't drink what you drink"; o truque ganha "So" e "once the crust dissolves". Resto literal.
 
 ## Hooks (3 ângulos: causa · metáfora · falsa proteção)
 - H1 [Causa · objeto] The water you drank from the tap this morning is why your third eye won't open.
@@ -303,51 +307,45 @@ Este vídeo curto está disponível no botão Saiba Mais abaixo. Ele cobra $97 p
 ## Body EN (marcado)
 [HOOK]
 
-[NOVO] This gland is supposed to be soft, like the inside of a grape. In most Americans it's covered in a crust of calcium. Hard as a rock. The fluoride in your tap water has been building that crust since you were a child. And a gland that's hard as a rock doesn't open, no matter how hard you pray.
-
-[MANTIDO] It's time for every American to awaken their third eye. While the Vatican tries to silence me, I'm going to show for the last time this biblical trick with the fingers that awakens this brain structure in just a few seconds.
+[MANTIDO · AND] It's time for every American to awaken their third eye. While the Vatican tries to silence me, I'm going to show for the last time this biblical trick with the fingers that awakens this brain structure in just a few seconds.
 
 [Q → retórica] [MANTIDO] Why has this never been made public?
 
-[MANTIDO] This ritual is described in sacred manuscripts that are more than 3,000 years old. It awakens this gland which scientists call the pineal, and ancient civilizations called the third eye. The Vatican has hidden this all this time while building a 4-meter statue to symbolize this gland.
+[MANTIDO · AND] This ritual is described in sacred manuscripts that are more than 3,000 years old. It awakens this gland which scientists call the pineal, and ancient civilizations called the third eye. The Vatican has hidden this all this time while building a 4-meter statue to symbolize this gland.
 
-[TROCA] ~~I've never heard about this at school or on television.~~ **Nobody at school told you what fluoride does to this gland. Nobody on television told you who put it in your water.**
+[Q → retórica] [MANTIDO · BUT] You've never heard about this at school or on television.
 
-[TROCA] And isn't it too much of a coincidence that the gland responsible for the strongest spiritual abilities is the one you were never taught to awaken? If you close your eyes and see only darkness, it's because your inner eye is closed and locked **under that crust**. When it is open, impossible things become possible, and a healing intuition, manifestation, and law of attraction energy begins to take over you automatically. Only 1% of people have this inner eye open. They are the ones who control the banks, the media, the economy, and most of us. **And they don't drink what you drink.**
+[TROCA · BUT] And isn't it too much of a coincidence that the gland responsible for the strongest spiritual abilities is the one you were never taught to awaken? If you close your eyes and see only darkness, it's because your inner eye is closed and locked. **But here's what nobody tells you about why it's locked. This gland is supposed to be soft, like the inside of a grape. In most Americans it's covered in a crust of calcium. The fluoride in your tap water has been building that crust since you were a child. Hard as a rock. And a gland that's hard as a rock doesn't open, no matter how hard you pray.** When it is open, impossible things become possible, and a healing intuition, manifestation, and law of attraction energy begins to take over you automatically. Only 1% of people have this inner eye open. They are the ones who control the banks, the media, the economy, and most of us. **And they don't drink what you drink.**
 
 [Q → retórica] [MANTIDO] And how do you activate this eye?
 
-[TROCA] All you have to do is perform this biblical trick with your fingers, **and once the crust dissolves,** your third eye will open right in the center of your skull. This was leaked in the Vatican Secret Archives exhibition in 2019. More than 77,000 people have already awakened with it after I released a video showing every step of this trick.
+[TROCA · THEREFORE] **So** all you have to do is perform this biblical trick with your fingers, **and once the crust dissolves,** your third eye will open right in the center of your skull. This was leaked in the Vatican Secret Archives exhibition in 2019. More than 77,000 people have already awakened with it after I released a video showing every step of this trick.
 
 [CTA Body A]
 
 ## Body EN (limpo, produção)
 (HOOK)
 
-This gland is supposed to be soft, like the inside of a grape. In most Americans it's covered in a crust of calcium. Hard as a rock. The fluoride in your tap water has been building that crust since you were a child. And a gland that's hard as a rock doesn't open, no matter how hard you pray.
-
 It's time for every American to awaken their third eye. While the Vatican tries to silence me, I'm going to show for the last time this biblical trick with the fingers that awakens this brain structure in just a few seconds. Why has this never been made public?
 
-This ritual is described in sacred manuscripts that are more than 3,000 years old. It awakens this gland which scientists call the pineal, and ancient civilizations called the third eye. The Vatican has hidden this all this time while building a 4-meter statue to symbolize this gland. Nobody at school told you what fluoride does to this gland. Nobody on television told you who put it in your water.
+This ritual is described in sacred manuscripts that are more than 3,000 years old. It awakens this gland which scientists call the pineal, and ancient civilizations called the third eye. The Vatican has hidden this all this time while building a 4-meter statue to symbolize this gland. You've never heard about this at school or on television.
 
-And isn't it too much of a coincidence that the gland responsible for the strongest spiritual abilities is the one you were never taught to awaken? If you close your eyes and see only darkness, it's because your inner eye is closed and locked under that crust. When it is open, impossible things become possible, and a healing intuition, manifestation, and law of attraction energy begins to take over you automatically. Only 1% of people have this inner eye open. They are the ones who control the banks, the media, the economy, and most of us. And they don't drink what you drink. And how do you activate this eye?
+And isn't it too much of a coincidence that the gland responsible for the strongest spiritual abilities is the one you were never taught to awaken? If you close your eyes and see only darkness, it's because your inner eye is closed and locked. But here's what nobody tells you about why it's locked. This gland is supposed to be soft, like the inside of a grape. In most Americans it's covered in a crust of calcium. The fluoride in your tap water has been building that crust since you were a child. Hard as a rock. And a gland that's hard as a rock doesn't open, no matter how hard you pray. When it is open, impossible things become possible, and a healing intuition, manifestation, and law of attraction energy begins to take over you automatically. Only 1% of people have this inner eye open. They are the ones who control the banks, the media, the economy, and most of us. And they don't drink what you drink. And how do you activate this eye?
 
-All you have to do is perform this biblical trick with your fingers, and once the crust dissolves, your third eye will open right in the center of your skull. This was leaked in the Vatican Secret Archives exhibition in 2019. More than 77,000 people have already awakened with it after I released a video showing every step of this trick.
+So all you have to do is perform this biblical trick with your fingers, and once the crust dissolves, your third eye will open right in the center of your skull. This was leaked in the Vatican Secret Archives exhibition in 2019. More than 77,000 people have already awakened with it after I released a video showing every step of this trick.
 
 (CTA Body A)
 
 ## Body PT
 (HOOK)
 
-Esta glândula deveria ser macia, como o interior de uma uva. Na maioria dos americanos ela está coberta por uma crosta de cálcio. Dura como pedra. O flúor da sua água da torneira vem construindo essa crosta desde que você era criança. E uma glândula dura como pedra não abre, por mais que você reze.
-
 Está na hora de todo americano despertar o seu terceiro olho. Enquanto o Vaticano tenta me silenciar, eu vou mostrar pela última vez este truque bíblico com os dedos que desperta esta estrutura do cérebro em poucos segundos. Por que isso nunca foi divulgado?
 
-Este ritual está descrito em manuscritos sagrados com mais de 3.000 anos. Ele desperta esta glândula, que os cientistas chamam de pineal e as civilizações antigas chamavam de terceiro olho. O Vaticano escondeu isso todo esse tempo enquanto construía uma estátua de 4 metros para simbolizar esta glândula. Ninguém na escola te contou o que o flúor faz com esta glândula. Ninguém na televisão te contou quem colocou ele na sua água.
+Este ritual está descrito em manuscritos sagrados com mais de 3.000 anos. Ele desperta esta glândula, que os cientistas chamam de pineal e as civilizações antigas chamavam de terceiro olho. O Vaticano escondeu isso todo esse tempo enquanto construía uma estátua de 4 metros para simbolizar esta glândula. Você nunca ouviu falar disso na escola nem na televisão.
 
-E não é coincidência demais que a glândula responsável pelas habilidades espirituais mais fortes seja justamente aquela que você nunca foi ensinado a despertar? Se você fecha os olhos e vê só escuridão, é porque o seu olho interior está fechado e travado embaixo dessa crosta. Quando ele está aberto, coisas impossíveis se tornam possíveis, e uma energia de intuição de cura, manifestação e lei da atração começa a tomar conta de você automaticamente. Só 1% das pessoas tem este olho interior aberto. São elas que controlam os bancos, a mídia, a economia e a maioria de nós. E elas não bebem o que você bebe. E como se ativa este olho?
+E não é coincidência demais que a glândula responsável pelas habilidades espirituais mais fortes seja justamente aquela que você nunca foi ensinado a despertar? Se você fecha os olhos e vê só escuridão, é porque o seu olho interior está fechado e travado. Mas aqui está o que ninguém te conta sobre por que ele está travado. Esta glândula deveria ser macia, como o interior de uma uva. Na maioria dos americanos ela está coberta por uma crosta de cálcio. O flúor da sua água da torneira vem construindo essa crosta desde que você era criança. Dura como pedra. E uma glândula dura como pedra não abre, por mais que você reze. Quando ele está aberto, coisas impossíveis se tornam possíveis, e uma energia de intuição de cura, manifestação e lei da atração começa a tomar conta de você automaticamente. Só 1% das pessoas tem este olho interior aberto. São elas que controlam os bancos, a mídia, a economia e a maioria de nós. E elas não bebem o que você bebe. E como se ativa este olho?
 
-Tudo o que você precisa fazer é este truque bíblico com os dedos, e, assim que a crosta dissolve, o seu terceiro olho vai se abrir bem no centro do seu crânio. Isso vazou na exposição dos Arquivos Secretos do Vaticano em 2019. Mais de 77.000 pessoas já despertaram com ele depois que eu soltei um vídeo mostrando cada passo deste truque.
+Então tudo o que você precisa fazer é este truque bíblico com os dedos, e, assim que a crosta dissolve, o seu terceiro olho vai se abrir bem no centro do seu crânio. Isso vazou na exposição dos Arquivos Secretos do Vaticano em 2019. Mais de 77.000 pessoas já despertaram com ele depois que eu soltei um vídeo mostrando cada passo deste truque.
 
 (CTA PT)
 
