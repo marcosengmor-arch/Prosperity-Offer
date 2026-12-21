@@ -193,6 +193,15 @@ Soar como mais um guru · falta da tríade ciência/Bíblia/tradição · tom qu
 | **LDV B06H1** | UGC | Loira americana ~50, sala de casa | Descobriu o ritual com médium no casamento da prima · Truque + promessa indireta (nunca mais cair em mentira, marido traía) | Headline "NATURAL WAY TO OPEN YOUR THIRD EYE" + "This ancient ritual to open the third eye is why I'll NEVER fall for a lie again." | **VALIDADO** |
 | B05 "mulher traída" | UGC | — | — | 4 hooks: 2 empatados, 2 prejuízo | Body tem potencial, mexer |
 
+### Escalados externos do David Song (oferta irmã, Joe Dispenza) — 3 bodies, 5 hooks
+Copy completa e dissecação: `02-ads-validados/12-DAVID-SONG-ADS-ESCALADOS.md`.
+| Body | Formato | Hooks que escalaram | Elementos próprios |
+|---|---|---|---|
+| **A** (3 ads: 01, 02, 03) | Podcast, apresentador polo preta + entrevistador, ~2:03 | 3 hooks, mesmo body palavra por palavra: Salomão/Vaticano silencia · vazou dos Arquivos Secretos em até 2 min · todos precisam descalcificar a pineal | Manuscritos 3.000 anos, estátua de 4 m do Vaticano, "feche os olhos, se só vê escuridão está fechado e travado", 1% controla bancos/mídia, truque dos dedos vazado em 2019, 77.000, $97 grátis 2 h, apagado 5x, "só 15 segundos" |
+| **B** (AD 04) | Clipe banido: âncora + "neurocientista" em podcast | 1 hook: "did you see this banned video clip? Gates crashed this neuroscientist's interview…" | Ameaças/contas perdidas, rabino em Israel, Rockefeller/Rothschild toda noite, manifestação/intuição/cura/clarividência, 900.000 alcançados, 2 h, 5x, sem preço |
+| **C** (ESC 04) | Documentário, narrador mascarado + B-roll histórico | 1 hook: clipe vazado da CIA + 3 datas (325, 391, 1945) | Flúor 1945, pergaminho "Elohim", Descartes/hindus, "and you drank it this morning", "now you know", padre morto → bilionário, ritual de 11 min, CTA sem preço |
+Regra extraída: body validado = fixa; a variável barata é a primeira frase do hook (Body A ×3, nosso 07H02 e B08 confirmam).
+
 ### Resultados (guia Análise de Dados)
 | Teste | ROI | Status |
 |---|---|---|

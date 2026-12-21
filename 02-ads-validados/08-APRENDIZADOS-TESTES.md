@@ -52,6 +52,13 @@ Fonte: prints do ClickUp + docs Leva 01, 04, 05 e 06. Só entram aqui ads com re
 ## AD 26 a 30 (11/12, em produção): 5 ads novos em cima da espinha do 07H02
 Avatar Joe Dispenza UGC, body do truque dos dedos, headline e CTA do 07. Uma big idea validada enxertada em cada: AD 26 Sinais (3 sinais entregues no body) · AD 27 Mentira ("never fall for a lie" + "once it opens, never closes") · AD 28 Canela (Êxodo 30, 4 ingredientes com função) · AD 29 Oração ("prayers aren't arriving", Mateus 6:22, ponte/carta) · AD 30 Rabino (origem da VSL V2: rabino do Brooklyn, fragmentos, Rogan derrubado). 3 hooks por ad, 3 ângulos distintos, sem repetição entre ads. Copy em `05-output/AD26-30-JOE-BIG-IDEAS.md`. Resultado: pendente.
 
+## Escalados externos do David Song (mesma oferta Terceiro Olho / Joe): 3 bodies, 5 hooks (registrado 21/12)
+Copy completa em `12-DAVID-SONG-ADS-ESCALADOS.md`. Conferido palavra a palavra:
+- **Body A (podcast, apresentador de polo preta + entrevistador).** Escalou 3 vezes com o MESMO body, trocando só a primeira frase do hook: AD 01 "The Vatican is silencing anyone who tries to show this King Solomon's ritual…" · AD 02 "This biblical trick recently leaked from the Vatican Secret Archives… in up to 2 minutes" · AD 03 "Most people still don't know this, but they all need to decalcify their pineal gland quickly". O resto do hook ("It's time for every American to awaken their third eye…") e tudo a partir de "Why has this never been made public?" é idêntico. É o body mais provado dos dois lados: segurou 3 aberturas distintas (conspiração, vazamento com prazo, saúde/descalcificar).
+- **Body B (clipe banido: âncora de telejornal + "neurocientista").** Escalou 1 vez, 1 hook ("Guys, did you see this banned video clip? Gates crashed this neuroscientist's interview…"). Nenhuma frase em comum com o A além dos números (3.000 anos, 77.000, 2 h, 5 remoções, 15 s). Vilão Rockefeller/Rothschild, rabino em Israel, sem $97 e sem doações.
+- **Body C (documentário, narrador mascarado).** 1 vez, 1 hook. Único com mecanismo do flúor (1945), 3 datas, pergaminho "Elohim", ritual de 11 min, CTA sem preço.
+- **Leitura:** o padrão "1 body, N hooks" do Body A é o mesmo que validou no nosso 07H02 e no B08 (mesmo body, 2 hooks em lucro). Quando um body valida, a variável mais barata e mais segura é o hook. Primeira frase troca, resto do hook e body ficam.
+
 ## Regras pra próxima leva
 - Avatar sempre da lista validada (`03-personagens/07-avatares-validados.md`), UGC. Mulher comum/médium de bairro ou Joe Dispenza (campeão 07H02); Theresa só com body já dela.
 - Corpo em primeira pessoa com uma cena física (onde estava, o que fez com as mãos, o que ouviu).
