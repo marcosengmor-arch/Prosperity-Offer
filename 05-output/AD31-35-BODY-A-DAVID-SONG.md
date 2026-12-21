@@ -236,8 +236,8 @@ Tudo o que você precisa fazer é este truque bíblico com os dedos, e o seu ter
   > PT: Esse truque com os dedos do podcast de um neurocientista é o motivo do meu terceiro olho finalmente ter aberto.
 - H2 [Contrarian] If you'd rather keep seeing darkness when you close your eyes, scroll past this.
   > PT: Se você prefere continuar vendo escuridão quando fecha os olhos, passa reto.
-- H3 [Gesto · base B04 "dois dedos entre as sobrancelhas"] Put two fingers between your eyebrows. Feel that pressure? A neuroscientist showed me what it is.
-  > PT: Coloque dois dedos entre as sobrancelhas. Sente essa pressão? Um neurocientista me mostrou o que é.
+- H3 [Gesto · base B04 "dois dedos entre as sobrancelhas"] Two fingers between your eyebrows. Feel that pressure? A neuroscientist told me what it is.
+  > PT: Dois dedos entre as sobrancelhas. Sente essa pressão? Um neurocientista me contou o que é.
 
 ## Body EN (marcado)
 [HOOK]
