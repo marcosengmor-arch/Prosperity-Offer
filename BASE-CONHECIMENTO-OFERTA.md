@@ -202,7 +202,7 @@ Copy completa e dissecação: `02-ads-validados/12-DAVID-SONG-ADS-ESCALADOS.md`.
 | **C** (ESC 04) | Documentário, narrador mascarado + B-roll histórico | 1 hook: clipe vazado da CIA + 3 datas (325, 391, 1945) | Flúor 1945, pergaminho "Elohim", Descartes/hindus, "and you drank it this morning", "now you know", padre morto → bilionário, ritual de 11 min, CTA sem preço |
 Regra extraída: body validado = fixa; a variável barata é a primeira frase do hook (Body A ×3, nosso 07H02 e B08 confirmam).
 
-Em teste (21/12): AD 31–35, cinco variantes de corpo do Body A (formato podcast, selo na testa, nota de 1 dólar, IntuitiveKB, crosta de flúor), `05-output/AD31-35-BODY-A-DAVID-SONG.md`.
+Em teste (21/12): AD 31–35, cinco variantes de corpo do Body A (livro removido Judas 1:14, selo na testa, nota de 1 dólar, IntuitiveKB, crosta de flúor), `05-output/AD31-35-BODY-A-DAVID-SONG.md`.
 
 ### Resultados (guia Análise de Dados)
 | Teste | ROI | Status |
