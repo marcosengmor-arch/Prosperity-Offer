@@ -57,7 +57,7 @@
 
 [MANTIDO] All you have to do is perform this biblical trick with your fingers, and your third eye will open right in the center of your skull. This was leaked in the Vatican Secret Archives exhibition in 2019. More than 77,000 people have already awakened with it after I released a video showing every step of this trick.
 
-[CTA Body A]
+[CTA Body A] This short video is available through the Learn More button below. I charge $97 for each viewing, but now, after thousands of people donated part of the unexpected amounts of money they received after activating their third eye with this trick, I'm making this video free for the next 2 hours. Video platforms have deleted this content more than 5 times in the last week under an order linked to the Vatican, claiming unauthorized knowledge. And the next removal could be permanent. That's why I advise you to stop whatever you're doing and click the Learn More button below now to watch this video before it disappears. They don't want you to discover it, but it only takes 15 seconds for your third eye to awaken.
 
 ## Body EN (limpo, produção)
 (HOOK)
@@ -72,7 +72,7 @@ And isn't it too much of a coincidence that the gland responsible for the strong
 
 All you have to do is perform this biblical trick with your fingers, and your third eye will open right in the center of your skull. This was leaked in the Vatican Secret Archives exhibition in 2019. More than 77,000 people have already awakened with it after I released a video showing every step of this trick.
 
-(CTA Body A)
+This short video is available through the Learn More button below. I charge $97 for each viewing, but now, after thousands of people donated part of the unexpected amounts of money they received after activating their third eye with this trick, I'm making this video free for the next 2 hours. Video platforms have deleted this content more than 5 times in the last week under an order linked to the Vatican, claiming unauthorized knowledge. And the next removal could be permanent. That's why I advise you to stop whatever you're doing and click the Learn More button below now to watch this video before it disappears. They don't want you to discover it, but it only takes 15 seconds for your third eye to awaken.
 
 ## Body PT
 (HOOK)
@@ -87,7 +87,7 @@ E não é coincidência demais que a glândula responsável pelas habilidades es
 
 Tudo o que você precisa fazer é este truque bíblico com os dedos, e o seu terceiro olho vai se abrir bem no centro do seu crânio. Isso vazou na exposição dos Arquivos Secretos do Vaticano em 2019. Mais de 77.000 pessoas já despertaram com ele depois que eu soltei um vídeo mostrando cada passo deste truque.
 
-(CTA PT)
+Este vídeo curto está disponível no botão Saiba Mais abaixo. Eu cobro $97 por cada visualização, mas agora, depois que milhares de pessoas doaram parte das quantias inesperadas de dinheiro que receberam depois de ativar o terceiro olho com este truque, estou liberando este vídeo de graça pelas próximas 2 horas. As plataformas de vídeo apagaram este conteúdo mais de 5 vezes na última semana, sob uma ordem ligada ao Vaticano, alegando conhecimento não autorizado. E a próxima remoção pode ser permanente. Por isso eu te aconselho a parar o que estiver fazendo e clicar agora no botão Saiba Mais abaixo para assistir a este vídeo antes que ele desapareça. Eles não querem que você descubra, mas leva só 15 segundos para o seu terceiro olho despertar.
 
 ---
 
@@ -124,7 +124,7 @@ Tudo o que você precisa fazer é este truque bíblico com os dedos, e o seu ter
 
 [MANTIDO] All you have to do is perform this biblical trick with your fingers, and your third eye will open right in the center of your skull. This was leaked in the Vatican Secret Archives exhibition in 2019. More than 77,000 people have already awakened with it after I released a video showing every step of this trick.
 
-[CTA Body A]
+[CTA Body A] This short video is available through the Learn More button below. I charge $97 for each viewing, but now, after thousands of people donated part of the unexpected amounts of money they received after activating their third eye with this trick, I'm making this video free for the next 2 hours. Video platforms have deleted this content more than 5 times in the last week under an order linked to the Vatican, claiming unauthorized knowledge. And the next removal could be permanent. That's why I advise you to stop whatever you're doing and click the Learn More button below now to watch this video before it disappears. They don't want you to discover it, but it only takes 15 seconds for your third eye to awaken.
 
 ## Body EN (limpo, produção)
 (HOOK)
@@ -139,7 +139,7 @@ And isn't it too much of a coincidence that the gland responsible for the strong
 
 All you have to do is perform this biblical trick with your fingers, and your third eye will open right in the center of your skull. This was leaked in the Vatican Secret Archives exhibition in 2019. More than 77,000 people have already awakened with it after I released a video showing every step of this trick.
 
-(CTA Body A)
+This short video is available through the Learn More button below. I charge $97 for each viewing, but now, after thousands of people donated part of the unexpected amounts of money they received after activating their third eye with this trick, I'm making this video free for the next 2 hours. Video platforms have deleted this content more than 5 times in the last week under an order linked to the Vatican, claiming unauthorized knowledge. And the next removal could be permanent. That's why I advise you to stop whatever you're doing and click the Learn More button below now to watch this video before it disappears. They don't want you to discover it, but it only takes 15 seconds for your third eye to awaken.
 
 ## Body PT
 (HOOK)
@@ -154,7 +154,7 @@ E não é coincidência demais que a glândula responsável pelas habilidades es
 
 Tudo o que você precisa fazer é este truque bíblico com os dedos, e o seu terceiro olho vai se abrir bem no centro do seu crânio. Isso vazou na exposição dos Arquivos Secretos do Vaticano em 2019. Mais de 77.000 pessoas já despertaram com ele depois que eu soltei um vídeo mostrando cada passo deste truque.
 
-(CTA PT)
+Este vídeo curto está disponível no botão Saiba Mais abaixo. Eu cobro $97 por cada visualização, mas agora, depois que milhares de pessoas doaram parte das quantias inesperadas de dinheiro que receberam depois de ativar o terceiro olho com este truque, estou liberando este vídeo de graça pelas próximas 2 horas. As plataformas de vídeo apagaram este conteúdo mais de 5 vezes na última semana, sob uma ordem ligada ao Vaticano, alegando conhecimento não autorizado. E a próxima remoção pode ser permanente. Por isso eu te aconselho a parar o que estiver fazendo e clicar agora no botão Saiba Mais abaixo para assistir a este vídeo antes que ele desapareça. Eles não querem que você descubra, mas leva só 15 segundos para o seu terceiro olho despertar.
 
 ---
 
@@ -191,7 +191,7 @@ Tudo o que você precisa fazer é este truque bíblico com os dedos, e o seu ter
 
 [MANTIDO] All you have to do is perform this biblical trick with your fingers, and your third eye will open right in the center of your skull. This was leaked in the Vatican Secret Archives exhibition in 2019. More than 77,000 people have already awakened with it after I released a video showing every step of this trick.
 
-[CTA Body A]
+[CTA Body A] This short video is available through the Learn More button below. I charge $97 for each viewing, but now, after thousands of people donated part of the unexpected amounts of money they received after activating their third eye with this trick, I'm making this video free for the next 2 hours. Video platforms have deleted this content more than 5 times in the last week under an order linked to the Vatican, claiming unauthorized knowledge. And the next removal could be permanent. That's why I advise you to stop whatever you're doing and click the Learn More button below now to watch this video before it disappears. They don't want you to discover it, but it only takes 15 seconds for your third eye to awaken.
 
 ## Body EN (limpo, produção)
 (HOOK)
@@ -206,7 +206,7 @@ And isn't it too much of a coincidence that the gland responsible for the strong
 
 All you have to do is perform this biblical trick with your fingers, and your third eye will open right in the center of your skull. This was leaked in the Vatican Secret Archives exhibition in 2019. More than 77,000 people have already awakened with it after I released a video showing every step of this trick.
 
-(CTA Body A)
+This short video is available through the Learn More button below. I charge $97 for each viewing, but now, after thousands of people donated part of the unexpected amounts of money they received after activating their third eye with this trick, I'm making this video free for the next 2 hours. Video platforms have deleted this content more than 5 times in the last week under an order linked to the Vatican, claiming unauthorized knowledge. And the next removal could be permanent. That's why I advise you to stop whatever you're doing and click the Learn More button below now to watch this video before it disappears. They don't want you to discover it, but it only takes 15 seconds for your third eye to awaken.
 
 ## Body PT
 (HOOK)
@@ -221,7 +221,7 @@ E não é coincidência demais que a glândula responsável pelas habilidades es
 
 Tudo o que você precisa fazer é este truque bíblico com os dedos, e o seu terceiro olho vai se abrir bem no centro do seu crânio. Isso vazou na exposição dos Arquivos Secretos do Vaticano em 2019. Mais de 77.000 pessoas já despertaram com ele depois que eu soltei um vídeo mostrando cada passo deste truque.
 
-(CTA PT)
+Este vídeo curto está disponível no botão Saiba Mais abaixo. Eu cobro $97 por cada visualização, mas agora, depois que milhares de pessoas doaram parte das quantias inesperadas de dinheiro que receberam depois de ativar o terceiro olho com este truque, estou liberando este vídeo de graça pelas próximas 2 horas. As plataformas de vídeo apagaram este conteúdo mais de 5 vezes na última semana, sob uma ordem ligada ao Vaticano, alegando conhecimento não autorizado. E a próxima remoção pode ser permanente. Por isso eu te aconselho a parar o que estiver fazendo e clicar agora no botão Saiba Mais abaixo para assistir a este vídeo antes que ele desapareça. Eles não querem que você descubra, mas leva só 15 segundos para o seu terceiro olho despertar.
 
 ---
 
@@ -319,7 +319,7 @@ Este vídeo curto está disponível no botão Saiba Mais abaixo. Ele cobra $97 p
 
 [TROCA] All you have to do is perform this biblical trick with your fingers, **and once the crust dissolves,** your third eye will open right in the center of your skull. This was leaked in the Vatican Secret Archives exhibition in 2019. More than 77,000 people have already awakened with it after I released a video showing every step of this trick.
 
-[CTA Body A]
+[CTA Body A] This short video is available through the Learn More button below. I charge $97 for each viewing, but now, after thousands of people donated part of the unexpected amounts of money they received after activating their third eye with this trick, I'm making this video free for the next 2 hours. Video platforms have deleted this content more than 5 times in the last week under an order linked to the Vatican, claiming unauthorized knowledge. And the next removal could be permanent. That's why I advise you to stop whatever you're doing and click the Learn More button below now to watch this video before it disappears. They don't want you to discover it, but it only takes 15 seconds for your third eye to awaken.
 
 ## Body EN (limpo, produção)
 (HOOK)
@@ -334,7 +334,7 @@ And isn't it too much of a coincidence that the gland responsible for the strong
 
 All you have to do is perform this biblical trick with your fingers, and once the crust dissolves, your third eye will open right in the center of your skull. This was leaked in the Vatican Secret Archives exhibition in 2019. More than 77,000 people have already awakened with it after I released a video showing every step of this trick.
 
-(CTA Body A)
+This short video is available through the Learn More button below. I charge $97 for each viewing, but now, after thousands of people donated part of the unexpected amounts of money they received after activating their third eye with this trick, I'm making this video free for the next 2 hours. Video platforms have deleted this content more than 5 times in the last week under an order linked to the Vatican, claiming unauthorized knowledge. And the next removal could be permanent. That's why I advise you to stop whatever you're doing and click the Learn More button below now to watch this video before it disappears. They don't want you to discover it, but it only takes 15 seconds for your third eye to awaken.
 
 ## Body PT
 (HOOK)
@@ -349,7 +349,7 @@ E não é coincidência demais que a glândula responsável pelas habilidades es
 
 Tudo o que você precisa fazer é este truque bíblico com os dedos, e, assim que a crosta dissolve, o seu terceiro olho vai se abrir bem no centro do seu crânio. Isso vazou na exposição dos Arquivos Secretos do Vaticano em 2019. Mais de 77.000 pessoas já despertaram com ele depois que eu soltei um vídeo mostrando cada passo deste truque.
 
-(CTA PT)
+Este vídeo curto está disponível no botão Saiba Mais abaixo. Eu cobro $97 por cada visualização, mas agora, depois que milhares de pessoas doaram parte das quantias inesperadas de dinheiro que receberam depois de ativar o terceiro olho com este truque, estou liberando este vídeo de graça pelas próximas 2 horas. As plataformas de vídeo apagaram este conteúdo mais de 5 vezes na última semana, sob uma ordem ligada ao Vaticano, alegando conhecimento não autorizado. E a próxima remoção pode ser permanente. Por isso eu te aconselho a parar o que estiver fazendo e clicar agora no botão Saiba Mais abaixo para assistir a este vídeo antes que ele desapareça. Eles não querem que você descubra, mas leva só 15 segundos para o seu terceiro olho despertar.
 
 ---
 
