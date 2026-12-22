@@ -1,10 +1,14 @@
-# AD 31 A 35 — 5 VARIANTES DE CORPO EM CIMA DO BODY A DO DAVID SONG (21/12/2026)
+# AD 31 A 35 — 5 VARIANTES DE CORPO EM CIMA DO BODY A DO DAVID SONG (rev 2, 22/12/2026)
 
-**Base:** Body A dos escalados AD 01/02/03 do David Song (`02-ads-validados/12-DAVID-SONG-ADS-ESCALADOS.md`), palavra por palavra, falado pelo Joe Dispenza. É o mesmo corpo que validou no nosso 07H02 (ROAS 2,02).
-**Headline fixa:** `NATURAL WAY TO OPEN YOUR THIRD EYE`.
-**CTA em todos:** o CTA do próprio Body A, literal (abaixo). No AD 34 (avatar feminino) vira 3ª pessoa: "he charges", "he's making", "after he released".
-**Regra da leva:** hook é hook (3 por ad, ângulos distintos, nenhum repetido com 07, 01–30 nem entre si). A variante de cada ad é no CORPO: 31 ângulo bíblico (livro removido) · 32 ângulo bíblico (selo na testa) · 33 ângulo conspiração (dólar) · 34 avatar · 35 mecanismo.
-**Marcação:** `[MANTIDO]` = Body A literal · `[SAI]` = removido · `[NOVO]` = texto novo · `[TROCA]` = frase do Body A com troca mínima · `[Q]` = pergunta do entrevistador (no UGC vira pergunta retórica na boca de quem fala, como no 07).
+Oferta: Soul Flush / Third Eye. Regras aplicadas:
+- **Body base:** Body A dos escalados AD 01/02/03 do David Song (`02-ads-validados/12-DAVID-SONG-ADS-ESCALADOS.md`), palavra por palavra. É o mesmo corpo do nosso 07H02 (ROAS 2,02). Cada ad muda UM eixo do corpo: 31 ângulo bíblico (livro removido) · 32 ângulo bíblico (selo na testa) · 33 ângulo conspiração (nota de 1 dólar) · 34 avatar (IntuitiveKB) · 35 mecanismo (crosta de flúor).
+- **Hooks:** sempre derivados de um hook validado, frase inteira e fluida, com a promessa do terceiro olho dentro (motivo pra parar o scroll). Marcação: **[literal]** = sem mudança · **[1-2 palavras]** = troca mínima · **[ângulo de X]** = mesma estrutura, conteúdo do ad. 3 estruturas diferentes por ad, no máximo 1 conspiração por trio, nenhum hook repetido com 07, 01–30 nem entre si.
+- **Formato:** UGC, avatar falando pra câmera em casa (igual ao 07H02), com objeto na mão nos primeiros segundos e inserts curtos. O hook é falado pelo avatar; o Visual Hook diz o que aparece na tela enquanto ele fala.
+- **Headline fixa:** `NATURAL WAY TO OPEN YOUR THIRD EYE`.
+- **CTA:** o do próprio Body A, literal, colado no fim do body. No AD 34 vira 3ª pessoa ("he charges", "he's making", "after he released").
+- **Marcação no body:** `[MANTIDO]` = Body A literal · `[SAI]` = removido · `[NOVO]` = texto novo · `[TROCA]` = frase do Body A com troca mínima · `[Q → retórica]` = pergunta do entrevistador na boca do avatar, como no 07.
+
+Origem dos hooks validados usados: SD02 H1 "three years / two minutes" · B06H1 "this ancient ritual is why I'll NEVER…" · DDV-AD02 "close your eyes, if all you see is darkness" · ADL01 "don't watch this video" · JEFF "you're not going to believe what happened this morning" · cinnamon "if you have a cinnamon stick in your kitchen" · B08 H3 "here's something the church never told you" · B08 H2 "the most powerful men on Earth…" · VG08 "if you can't remember your dreams… blocked since you were a kid" · DS AD03 "most people still don't know this, but…".
 
 ## Body A (referência, EN)
 > HOOK (1ª frase variável) + It's time for every American to awaken their third eye. While the Vatican tries to silence me, I'm going to show for the last time this biblical trick with the fingers that awakens this brain structure in just a few seconds.
@@ -25,18 +29,32 @@
 
 # AD 31 — ÂNGULO BÍBLICO: O LIVRO QUE TIRARAM DA SUA BÍBLIA (Judas 1:14 / Enoque)
 
-**Eixo:** ângulo. A sua Bíblia cita o Livro de Enoque em Judas 1:14, e o livro não está nela. Enoque é descrito como "o homem cujos olhos Deus abriu" (1 Enoque 1:2). Tiraram o livro e deixaram a citação. Você lê a citação todo ano sem saber de onde veio.
-**Avatar:** Joe Dispenza, UGC, igual ao 07. Bíblia aberta em Judas nos primeiros segundos.
-**Mexe em:** entra um bloco novo antes do Body A; a frase do Vaticano ganha "took the book out and left the quote in"; a frase da escola vira "nobody told you where it came from". Resto literal.
-**Nota:** substituiu a versão "formato podcast", que era réplica do escalado (mesmo body, formato e avatar sósia). Formato podcast fica pra outra leva, com entrevistadora validada.
+**Formato:** UGC, Joe Dispenza falando pra câmera em casa (igual ao 07H02). Bíblia aberta em Judas na mão nos primeiros 5 s; inserts: versículo Judas 14 em destaque, capa antiga do Livro de Enoque, sumário de uma Bíblia sem Enoque, estátua da pinha, mãos fazendo o truque.
+**Avatar:** Joe Dispenza (avatar IA do 07H02). Lettering "Joe Dispenza".
+**Estrutura base:** Body A do David Song (AD 01/02/03) = 07H02.
+**Big Idea:** a sua Bíblia cita um livro que não está nela (Judas 14 cita Enoque), e esse livro era sobre o homem cujos olhos Deus abriu.
+**Core Benefit:** abrir o terceiro olho em 15 segundos com o truque bíblico dos dedos.
+**Ângulo:** escritura + livro removido (1 conspiração, no H1).
+**Mexe no body:** entra um bloco novo antes do Body A; a frase do Vaticano ganha "leaving the one book that explained it out of your Bible"; a frase da escola vira "nobody told you where it came from". Resto literal.
 
-## Hooks (3 ângulos: versículo como prova · objeto em casa · teste) · 1 conspiração no trio (H1)
-- H1 [Versículo · prova] Your Bible quotes a book they removed from your Bible. Jude 14. Go look.
-  > PT: A sua Bíblia cita um livro que tiraram da sua Bíblia. Judas 14. Vai conferir.
-- H2 [Objeto em casa · base "cinnamon stick in your kitchen"] If you have a Bible at home, you have the proof. Jude, verse 14.
-  > PT: Se você tem uma Bíblia em casa, você tem a prova. Judas, versículo 14.
-- H3 [Teste · base DDV "close your eyes"] Close your eyes. If you only see darkness, read Jude 14 tonight.
-  > PT: Feche os olhos. Se você só vê escuridão, leia Judas 14 hoje à noite.
+## Hooks AD 31
+
+**H1 [ângulo de B08 H3 "something the church never told you"]**
+This is how Enoch opened his inner eye. Here's the one book the church left out of your Bible.
+> PT: Foi assim que Enoque abriu o olho interior. Este é o único livro que a igreja deixou fora da sua Bíblia.
+> Na tela: Joe com a Bíblia aberta; insert da capa do Livro de Enoque.
+
+**H2 [ângulo de SD02 H1 "three years / two minutes"]**
+It took Enoch a lifetime to have his eyes opened by God, but I'm going to show you how to do it in two minutes.
+> PT: Enoque levou a vida inteira pra ter os olhos abertos por Deus, mas eu vou te mostrar como fazer isso em dois minutos.
+> Na tela: Joe falando; insert de gravura antiga de Enoque, corte pras mãos dele fazendo o truque.
+
+**H3 [ângulo de cinnamon "if you have a cinnamon stick in your kitchen"]**
+If you have a Bible in your house, you already have the first step to opening your third eye. It's in Jude, verse 14.
+> PT: Se você tem uma Bíblia em casa, você já tem o primeiro passo pra abrir o seu terceiro olho. Está em Judas, versículo 14.
+> Na tela: Joe pega a Bíblia da mesa e abre; zoom no versículo.
+
+**Visual Hook:** UGC tela cheia, Joe com a Bíblia aberta na mão, versículo Judas 14 em lettering grande nos primeiros 3 s.
 
 ## Body EN (marcado)
 [HOOK]
@@ -91,19 +109,34 @@ Este vídeo curto está disponível no botão Saiba Mais abaixo. Eu cobro $97 po
 
 ---
 
-# AD 32 — ÂNGULO BÍBLICO: O SELO NA TESTA
+# AD 32 — ÂNGULO BÍBLICO: O SELO NA TESTA (Ezequiel 9:4, Apocalipse 7:3 e 22:4)
 
-**Eixo:** ângulo. A Bíblia fala três vezes de uma marca que Deus põe na testa dos que são dEle (Ezequiel 9:4, Apocalipse 7:3, Apocalipse 22:4). O terceiro olho é esse selo. Te ensinaram a temer uma marca na testa pra você nunca procurar a que Deus pôs lá.
-**Avatar:** Joe Dispenza, UGC, igual ao 07. Bíblia aberta na mão nos primeiros segundos.
-**Mexe em:** entra um bloco novo antes do Body A; a frase do Vaticano ganha um fecho; "closed and locked" vira "selo apagado"; a frase da escola sai. Resto literal.
+**Formato:** UGC, Joe Dispenza falando pra câmera em casa. Bíblia na mão nos primeiros segundos; inserts: os 3 versículos em lettering, mão tocando o centro da testa, imagem da pineal no centro do cérebro, estátua da pinha, mãos fazendo o truque.
+**Avatar:** Joe Dispenza (avatar IA do 07H02). Lettering "Joe Dispenza".
+**Estrutura base:** Body A do David Song (AD 01/02/03) = 07H02.
+**Big Idea:** a Bíblia fala três vezes de uma marca que Deus põe na testa dos que são dEle; o terceiro olho é esse selo, e te ensinaram a temer uma marca na testa pra você nunca procurar a que Deus pôs lá.
+**Core Benefit:** reacender o selo (abrir o terceiro olho) em 15 segundos.
+**Ângulo:** escritura + pertencimento + medo invertido (1 conspiração, no H1).
+**Mexe no body:** entra um bloco novo antes do Body A; a frase do Vaticano ganha "taught you to fear a mark on the forehead"; "closed and locked" vira "the seal is there, but it has gone dark"; a frase da escola sai. Resto literal.
 
-## Hooks (3 ângulos: versículo · abertura "most people still don't know" · teste)
-- H1 [Versículo · objeto] Revelation 22:4 says God's name is on your forehead. Nobody told you it's a gland.
-  > PT: Apocalipse 22:4 diz que o nome de Deus está na sua testa. Ninguém te contou que é uma glândula.
-- H2 [Abertura DS · base "Most people still don't know this, but…" (validada 3x + Body 04)] Most Christians still don't know this, but God's seal on your forehead can go dark.
-  > PT: A maioria dos cristãos ainda não sabe disso, mas o selo de Deus na sua testa pode apagar.
-- H3 [Teste · base DDV + B04 "dois dedos"] Close your eyes. Touch the center of your forehead. Feel nothing? Your seal went dark.
-  > PT: Feche os olhos. Toque o centro da sua testa. Não sente nada? O seu selo apagou.
+## Hooks AD 32
+
+**H1 [ângulo de B08 H3 "something the church never told you"]**
+This is how you reignite the seal God put on your forehead. Here's something the church never told you.
+> PT: É assim que você reacende o selo que Deus colocou na sua testa. Aqui está algo que a igreja nunca te contou.
+> Na tela: Joe falando; insert de Apocalipse 22:4 em lettering, corte pra mão no centro da testa.
+
+**H2 [ângulo de DS AD03 "most people still don't know this, but…"]**
+Most Christians still don't know this, but the seal God placed on your forehead can go dark. And when it does, nothing you pray for arrives.
+> PT: A maioria dos cristãos ainda não sabe disso, mas o selo que Deus colocou na sua testa pode apagar. E quando apaga, nada do que você pede chega.
+> Na tela: Joe falando; insert de uma mulher rezando de olhos fechados, luz na testa apagando.
+
+**H3 [ângulo de DDV-AD02 "close your eyes, if all you see is darkness"]**
+Close your eyes. If all you see is darkness, the seal on your forehead has gone dark, and I'll show you how to light it back up in 15 seconds.
+> PT: Feche os olhos. Se tudo o que você vê é escuridão, o selo na sua testa apagou, e eu vou te mostrar como acender ele de novo em 15 segundos.
+> Na tela: Joe fecha os olhos e toca a testa; tela escurece 1 s; volta com a pineal acesa no centro do cérebro.
+
+**Visual Hook:** UGC tela cheia, Joe com a Bíblia; lettering dos 3 versículos entrando um a um (Ezequiel 9:4 · Apocalipse 7:3 · Apocalipse 22:4).
 
 ## Body EN (marcado)
 [HOOK]
@@ -160,17 +193,32 @@ Este vídeo curto está disponível no botão Saiba Mais abaixo. Eu cobro $97 po
 
 # AD 33 — ÂNGULO CONSPIRAÇÃO: O OLHO NA NOTA DE 1 DÓLAR
 
-**Eixo:** ângulo. O 1% que controla os bancos imprimiu o olho em cima da pirâmide na própria nota. Você carrega o símbolo deles no bolso todo dia e nunca te ensinaram o que é. O inimigo muda de Vaticano pra banqueiros; o Vaticano vira uma linha.
-**Avatar:** Joe Dispenza, UGC, igual ao 07. Nota de 1 dólar na mão, virada pro verso, nos primeiros segundos.
-**Mexe em:** entra um bloco novo antes do Body A; a frase do Vaticano encolhe e ganha os banqueiros; a frase da escola vira "that was the point"; o bloco do 1% ganha uma frase. Resto literal.
+**Formato:** UGC, Joe Dispenza falando pra câmera em casa. Nota de 1 dólar na mão, virada pro verso, nos primeiros segundos; inserts: zoom no olho sobre a pirâmide, estátua da pinha, imagem da pineal, prédio de banco, mãos fazendo o truque.
+**Avatar:** Joe Dispenza (avatar IA do 07H02). Lettering "Joe Dispenza".
+**Estrutura base:** Body A do David Song (AD 01/02/03) = 07H02.
+**Big Idea:** o 1% que controla os bancos imprimiu o olho em cima da pirâmide na própria nota; você carrega o símbolo deles no bolso e nunca te ensinaram o que é.
+**Core Benefit:** abrir o olho que está impresso no seu dinheiro e fechado na sua cabeça, em 15 segundos.
+**Ângulo:** objeto no bolso + conspiração dos banqueiros (1 conspiração, no H2).
+**Mexe no body:** entra um bloco novo antes do Body A; a frase do Vaticano encolhe e ganha "the bankers printed it on your money"; a frase da escola vira "that was the point"; o bloco do 1% ganha "they put the eye on the money so you would see it a thousand times…". Resto literal.
 
-## Hooks (3 ângulos: objeto em casa · fofoca · ação) · 1 conspiração no trio (H1)
-- H1 [Objeto em casa · base "cinnamon stick in your kitchen"] There's a third eye printed on every dollar in your wallet. Here's why.
-  > PT: Tem um terceiro olho impresso em cada dólar da sua carteira. Eis o porquê.
-- H2 [Fofoca · base JEFF "you're not going to believe what happened this morning"] You're not going to believe what I found on a dollar bill this morning.
-  > PT: Você não vai acreditar no que eu encontrei numa nota de dólar hoje de manhã.
-- H3 [Ação/teste · base DDV] Take out a dollar bill. That eye above the pyramid is inside your skull.
-  > PT: Pegue uma nota de dólar. Aquele olho em cima da pirâmide está dentro do seu crânio.
+## Hooks AD 33
+
+**H1 [ângulo de cinnamon "if you have a cinnamon stick in your kitchen"]**
+If you have a one dollar bill in your wallet, you're holding the biggest clue to opening your third eye, and nobody ever told you.
+> PT: Se você tem uma nota de um dólar na carteira, você está segurando a maior pista pra abrir o seu terceiro olho, e ninguém nunca te contou.
+> Na tela: Joe tira a nota da carteira e vira; zoom no olho sobre a pirâmide.
+
+**H2 [ângulo de JEFF "you're not going to believe what happened this morning"]**
+You're not going to believe what I found on a dollar bill this morning. The men who print your money know exactly how to open your third eye, and they've been hiding it in plain sight.
+> PT: Você não vai acreditar no que eu encontrei numa nota de dólar hoje de manhã. Os homens que imprimem o seu dinheiro sabem exatamente como abrir o seu terceiro olho, e escondem isso à vista de todos.
+> Na tela: Joe com a nota na mão; insert de prédio de banco e de homens de terno; volta pro olho da nota.
+
+**H3 [ângulo de DDV-AD02 "close your eyes, if all you see is darkness"]**
+Close your eyes. If all you see is darkness, the eye on your dollar bill is the one that's shut inside your head. Here's how to open it.
+> PT: Feche os olhos. Se tudo o que você vê é escuridão, o olho da sua nota de dólar é o que está fechado dentro da sua cabeça. Aqui está como abrir.
+> Na tela: Joe fecha os olhos; tela escura 1 s; corte do olho da nota pra imagem da pineal no centro do cérebro.
+
+**Visual Hook:** UGC tela cheia, Joe com a nota de 1 dólar virada pra câmera, zoom no olho sobre a pirâmide nos primeiros 3 s.
 
 ## Body EN (marcado)
 [HOOK]
@@ -225,19 +273,34 @@ Este vídeo curto está disponível no botão Saiba Mais abaixo. Eu cobro $97 po
 
 ---
 
-# AD 34 — AVATAR: INTUITIVEKB (corpo intacto, 3ª pessoa)
+# AD 34 — AVATAR: INTUITIVEKB (Body A intacto, 3ª pessoa)
 
-**Eixo:** avatar. Body A literal, mas quem fala é uma mulher comum validada que nunca rodou com esse body: IntuitiveKB (Karen Bell, youtube.com/@IntuitiveKB/shorts, "deu bom" em 22/10). Ela aprendeu com o vídeo do Joe; "I" do Joe vira "he" só onde ele é o dono do vídeo/do preço. O resto da copy fica na boca dela em 1ª pessoa (ela também quer mostrar).
-**Avatar:** IntuitiveKB, UGC, em casa, falando pra câmera. Regra: avatar é só rosto e cenário, voz da copy é a dos validados.
-**Mexe em:** "silence me" → "silence him"; "I released" → "he released"; CTA em 3ª pessoa. Nada mais.
+**Formato:** UGC, mulher comum falando pra câmera em casa (sala, luz natural). Sem objeto obrigatório; inserts: frame de podcast com o Joe, mãos fazendo o truque, estátua da pinha, imagem da pineal, tela "REMOVED".
+**Avatar:** IntuitiveKB (Karen Bell, youtube.com/@IntuitiveKB/shorts). Validada ("deu bom", 22/10), nunca rodou com este body. Só rosto e cenário dela; voz da copy = Body A. Sem lettering de nome.
+**Estrutura base:** Body A do David Song (AD 01/02/03) = 07H02, em 3ª pessoa onde o Joe é dono do vídeo e do preço.
+**Big Idea:** a mesma do Body A (Vaticano, manuscritos, 1%, truque vazado em 2019), contada por uma mulher comum que aprendeu com o vídeo do neurocientista.
+**Core Benefit:** abrir o terceiro olho em 15 segundos com o truque bíblico dos dedos.
+**Ângulo:** testemunho de mulher comum + os mesmos elementos do escalado.
+**Mexe no body:** "silence me" → "silence the man who leaked it"; "I released" → "he released"; CTA em 3ª pessoa. Nada mais.
 
-## Hooks (3 ângulos: ritual + resultado · contrarian · gesto)
-- H1 [Ritual + resultado · base B06H1] This finger trick from a neuroscientist's podcast is why my third eye finally opened.
-  > PT: Esse truque com os dedos do podcast de um neurocientista é o motivo do meu terceiro olho finalmente ter aberto.
-- H2 [Contrarian] If you'd rather keep seeing darkness when you close your eyes, scroll past this.
-  > PT: Se você prefere continuar vendo escuridão quando fecha os olhos, passa reto.
-- H3 [Gesto · base B04 "dois dedos entre as sobrancelhas"] Two fingers between your eyebrows. Feel that pressure? A neuroscientist told me what it is.
-  > PT: Dois dedos entre as sobrancelhas. Sente essa pressão? Um neurocientista me contou o que é.
+## Hooks AD 34
+
+**H1 [ângulo de B06H1 "this ancient ritual is why I'll NEVER…"]**
+This biblical finger trick a neuroscientist showed on a podcast is why my third eye finally opened after years of trying.
+> PT: Esse truque bíblico com os dedos que um neurocientista mostrou num podcast é o motivo do meu terceiro olho finalmente ter aberto depois de anos tentando.
+> Na tela: ela falando; insert do frame do podcast com o Joe fazendo o gesto.
+
+**H2 [ângulo de ADL01 "if you don't wanna open your third eye, don't watch this video"]**
+If you'd rather keep seeing darkness every time you close your eyes, don't watch this video.
+> PT: Se você prefere continuar vendo escuridão toda vez que fecha os olhos, não assista a este vídeo.
+> Na tela: ela falando direto pra câmera, sem insert, tela cheia.
+
+**H3 [ângulo de SD02 H1 "three years / two minutes"]**
+It took me three years to open my third eye, but a neuroscientist showed me how to do it in two minutes.
+> PT: Levei três anos pra abrir o meu terceiro olho, mas um neurocientista me mostrou como fazer isso em dois minutos.
+> Na tela: ela falando; insert rápido do Joe no podcast; corte pras mãos dela fazendo o truque.
+
+**Visual Hook:** UGC tela cheia, ela em casa, frame do podcast do Joe em tela dividida nos primeiros 3 s (H1 e H3).
 
 ## Body EN (marcado)
 [HOOK]
@@ -288,17 +351,32 @@ Este vídeo curto está disponível no botão Saiba Mais abaixo. Ele cobra $97 p
 
 # AD 35 — MECANISMO: A CROSTA DE FLÚOR
 
-**Eixo:** mecanismo. O Body A diz que o olho está "fechado e travado" mas não diz por quê. Entra a espinha da nossa VSL: a pineal calcificada pelo flúor da torneira, "se está dura como pedra, não funciona", e o truque dos dedos só funciona depois de dissolver a crosta. Sem citar ingrediente (AD 28 já fez Êxodo 30). Vaticano, 1%, 2019 e 77.000 ficam.
-**Avatar:** Joe Dispenza, UGC, igual ao 07. Copo d'água na mão nos primeiros segundos.
-**Mexe em:** entra um bloco novo antes do Body A; "closed and locked" ganha a crosta; a frase da escola vira a pergunta "who put it there"; o bloco do truque ganha "once the crust is gone". Resto literal.
+**Formato:** UGC, Joe Dispenza falando pra câmera em casa. Copo d'água na mão nos primeiros segundos; inserts: torneira aberta, imagem da pineal macia vs. calcificada (crosta branca), uva, pedra, estátua da pinha, mãos fazendo o truque.
+**Avatar:** Joe Dispenza (avatar IA do 07H02). Lettering "Joe Dispenza".
+**Estrutura base:** Body A do David Song (AD 01/02/03) = 07H02.
+**Big Idea:** o olho está "fechado e travado" porque a pineal está coberta por uma crosta de cálcio que o flúor da torneira construiu desde a infância; o truque só funciona depois que a crosta dissolve.
+**Core Benefit:** dissolver a crosta e abrir o terceiro olho em 15 segundos.
+**Ângulo:** mecanismo (nossa VSL) + elite que não bebe o que você bebe (1 conspiração, no H3). Sem ingrediente (AD 28 já fez Êxodo 30).
+**Mexe no body:** entra um bloco novo antes do Body A; a frase da escola vira "nobody told you what fluoride does / who put it in your water"; "closed and locked" ganha "under that crust"; o 1% ganha "they don't drink what you drink"; o truque ganha "once the crust dissolves". Resto literal.
 
-## Hooks (3 ângulos: causa · metáfora · falsa proteção)
-- H1 [Causa · base VG08 "tap water" + JEFF "this morning"] The tap water you drank this morning is why your third eye won't open.
-  > PT: A água da torneira que você bebeu hoje de manhã é o motivo do seu terceiro olho não abrir.
-- H2 [Metáfora · base "if it's hard as a rock, it won't work"] Your pineal gland should be soft. Yours is hard as a rock. Here's the fix.
-  > PT: A sua glândula pineal deveria ser macia. A sua está dura como pedra. Aqui está o conserto.
-- H3 [Falsa proteção] Dentists call it protection. It's the reason your third eye has been shut since childhood.
-  > PT: Os dentistas chamam de proteção. É o motivo do seu terceiro olho estar fechado desde criança.
+## Hooks AD 35
+
+**H1 [ângulo de VG08 "if you can't remember your dreams, watch till the end… blocked since you were a kid"]**
+If you drink tap water, watch this till the end. Your third eye has been blocked since you were a kid, and I'll show you how to unblock it in 15 seconds.
+> PT: Se você bebe água da torneira, assista até o fim. O seu terceiro olho está bloqueado desde criança, e eu vou te mostrar como desbloquear em 15 segundos.
+> Na tela: Joe com o copo d'água; insert de torneira aberta e de criança bebendo água.
+
+**H2 [ângulo de DS AD03 "most people still don't know this, but…"]**
+Most people still don't know this, but their pineal gland is hard as a rock right now. And a gland that hard will never open, no matter how hard you pray.
+> PT: A maioria das pessoas ainda não sabe disso, mas a glândula pineal delas está dura como pedra agora. E uma glândula assim nunca vai abrir, por mais que você reze.
+> Na tela: Joe falando; insert da pineal com crosta branca ao lado de uma pedra.
+
+**H3 [ângulo de B08 H2 "the most powerful men on Earth…"]**
+The most powerful men on Earth don't drink the water you drink, and that's the reason their third eye is open and yours is sealed shut.
+> PT: Os homens mais poderosos da Terra não bebem a água que você bebe, e é por isso que o terceiro olho deles está aberto e o seu está lacrado.
+> Na tela: Joe falando; insert de homens de terno com garrafas de vidro, corte pra torneira comum.
+
+**Visual Hook:** UGC tela cheia, Joe com o copo d'água, insert da pineal macia (uva) virando pedra nos primeiros 3 s.
 
 ## Body EN (marcado)
 [HOOK]
@@ -357,4 +435,4 @@ Este vídeo curto está disponível no botão Saiba Mais abaixo. Eu cobro $97 po
 35 (mecanismo, é a nossa espinha) → 33 (dólar) → 31 (livro removido) → 32 (selo) → 34 (avatar).
 
 ## Checagem de repetição e base
-Hooks: todos em estrutura validada nossa ou dos escalados do David Song, ≤15 palavras, objeto ou ação em cada um, 1 conspiração por trio, 3 estruturas distintas por ad. Bases: B08 H3 (31 H1, 32 H1), cinnamon "na sua cozinha" (31 H2, 33 H1), DDV "feche os olhos" (31 H3, 32 H3, 33 H3), abertura DS "most people still don't know" (32 H2), JEFF "this morning" (33 H2), B06H1 ritual + resultado (34 H1), ADL01 contrarian (34 H2), B04 dois dedos (34 H3), VG08 água/criança (35 H1, 35 H3), metáfora "hard as a rock" (35 H2). Nenhum literal dos 01–30, do 07 nem dos 3 do David Song. Corpo: AD 28 (Êxodo 30) e AD 20 (cartaz de 1950) não se repetem; o 35 não cita ingrediente nem campanha.
+Hooks (rev 2): todos derivados de um hook validado, frase inteira, promessa do terceiro olho dentro. Bases por ad: 31 = B08 H3 · SD02 · cinnamon · 32 = B08 H3 · DS AD03 · DDV · 33 = cinnamon · JEFF · DDV · 34 = B06H1 · ADL01 · SD02 · 35 = VG08 · DS AD03 · B08 H2. Conspiração: 1 por trio (31 H1, 32 H1, 33 H2, 35 H3; 34 nenhuma). Nenhum literal dos 01–30, do 07 nem dos 3 do David Song. Corpo: AD 28 (Êxodo 30) e AD 20 (cartaz de 1950) não se repetem.
