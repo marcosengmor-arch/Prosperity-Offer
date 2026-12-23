@@ -203,6 +203,7 @@ Copy completa e dissecação: `02-ads-validados/12-DAVID-SONG-ADS-ESCALADOS.md`.
 Regra extraída: body validado = fixa; a variável barata é a primeira frase do hook (Body A ×3, nosso 07H02 e B08 confirmam).
 
 Em teste (21/12): AD 31–35, cinco variantes de corpo do Body A (livro removido Judas 1:14, selo na testa, nota de 1 dólar, IntuitiveKB, crosta de flúor), `05-output/AD31-35-BODY-A-DAVID-SONG.md`.
+Em teste (23/12): AD 36–40, cinco variantes de corpo do Body B / clipe banido (2 Reis 6:17, CIA 1983 página 25, ritual de dormir dos filhos, Epstein ADD-03, Joe UGC sem abertura), `05-output/AD36-40-BODY-B-DAVID-SONG.md`.
 
 ### Resultados (guia Análise de Dados)
 | Teste | ROI | Status |
